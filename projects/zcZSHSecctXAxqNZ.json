@@ -1,0 +1,162 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "bd016ed4-fd5c-4c06-aaee-b9b16ee9c719",
+        "text": {
+          "ops": [
+            {
+              "insert": "📖 Medical Records SOP"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "6a89d37d-299c-49e9-9b29-f5ae8c5f6026",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Intake SOP: SLA + Hold Policy",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "454053c2-da76-4b16-81b2-158aab17cce9",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "SLA clock pauses while Status is Hold.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "5705a5d8-20ef-4ea9-a084-ebf428959125",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "When moving INTO Hold: set Hold Reason + Hold Started At (now) and clear Hold Ended At.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "58bf037b-6155-4ec5-9646-bf5b41fb98d8",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "When moving OUT of Hold: set Hold Ended At (now). Do not change Hold Started At.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "67b396a1-a0fc-4299-97d5-e39b0bf22a3d",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Reporting: Hold Duration = Hold Ended At - Hold Started At; open holds show blank Hold Ended At.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📉"
+    }
+  }
+}

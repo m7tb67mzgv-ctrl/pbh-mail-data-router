@@ -1,0 +1,90 @@
+{
+  "version": "2",
+  "flowTitle": "Smart Routing & Email Notifications",
+  "trigger": {
+    "valid": false,
+    "displayName": "When Medical Record Added",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.added",
+      "input": {
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "ACuwFdiVnTyknrmj"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b1b2c3d4-e5f6-7890-abcd-222222222222",
+      "valid": true,
+      "displayName": "Route by Priority",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "p1b2c3d4-e5f6-7890-abcd-333333333333",
+          "valid": true,
+          "displayName": "Critical/High Priority",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "5fab44b7-5f81-46d1-a090-72acb254d773",
+                        "data": "{{ trigger[\"@rec04\"] }}",
+                        "comparator": "opt-critical"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "c9b2c22a-299a-47f0-93d5-13fd58d92a54",
+                        "data": "{{ trigger[\"@rec04\"] }}",
+                        "comparator": "opt-high"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": []
+        },
+        {
+          "name": "p2b2c3d4-e5f6-7890-abcd-444444444444",
+          "valid": true,
+          "displayName": "Normal Priority",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": []
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

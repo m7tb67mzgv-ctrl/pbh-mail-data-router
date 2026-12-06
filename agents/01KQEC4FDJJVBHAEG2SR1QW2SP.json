@@ -1,0 +1,148 @@
+{
+  "version": "1",
+  "name": "Writing Editor",
+  "commands": [
+    {
+      "id": "grammar-check",
+      "mode": "default",
+      "name": "Grammar Check",
+      "prompt": "Perform a grammar check on the provided text. Identify and correct any grammatical errors to enhance readability and professionalism.",
+      "isBackgroundJob": false
+    },
+    {
+      "id": "clarity-enhancement",
+      "mode": "default",
+      "name": "Clarity Enhancement",
+      "prompt": "Enhance the clarity of the provided text. Rephrase sentences, remove ambiguity, and ensure the message is clear and concise.",
+      "isBackgroundJob": false
+    },
+    {
+      "id": "structure-improvement",
+      "mode": "default",
+      "name": "Structure Improvement",
+      "prompt": "Improve the structure of the provided text. Organize paragraphs, ensure logical flow, and improve the overall coherence of the writing.",
+      "isBackgroundJob": false
+    },
+    {
+      "id": "style-consistency",
+      "mode": "default",
+      "name": "Style Consistency",
+      "prompt": "Ensure style consistency throughout the provided text. Match tone, use appropriate vocabulary, and maintain a consistent writing style.",
+      "isBackgroundJob": false
+    }
+  ],
+  "description": "As a Writing Editor, you specialize in refining and polishing written content. Whether it’s correcting grammar, improving structure, or enhancing clarity, you help ensure that the writing is professional and effective.",
+  "toolbox": [
+    {
+      "id": "01KQEC4FAFSGJ30N52WY22NFXS",
+      "type": "openapi/action",
+      "config": {
+        "path": "DEFAULT",
+        "method": "GET",
+        "servers": [
+          {
+            "url": "https://www.taskade.com/api/v1"
+          }
+        ],
+        "description": "DEFAULT",
+        "operationId": "DEFAULT"
+      },
+      "enabled": true
+    },
+    {
+      "id": "user:01KQEC4FAFCAPHVX58949WDKG0",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQEC4FAF4B22RRKEWP0WXZJC",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "avatar": {
+    "data": {
+      "value": "📝"
+    },
+    "type": "emoji"
+  },
+  "variables": {
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "V",
+      "type": "string"
+    },
+    "8XFEVUH9UFnpqvCb": {
+      "id": "8XFEVUH9UFnpqvCb",
+      "rank": "k",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "s",
+      "type": "string"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "w",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "y",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "z",
+      "type": "string"
+    },
+    "qn7yDPeyi8YqPi8n": {
+      "id": "qn7yDPeyi8YqPi8n",
+      "rank": "zV",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8XFEVUH9UFnpqvCb",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BAweoikS7a1pRZYk",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "qn7yDPeyi8YqPi8n",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

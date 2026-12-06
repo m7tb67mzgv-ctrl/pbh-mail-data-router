@@ -1,0 +1,55 @@
+{
+  "version": "2",
+  "flowTitle": "Submission Tracking & Audit Log",
+  "trigger": {
+    "valid": false,
+    "displayName": "When Record Completed",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.completed",
+      "input": {
+        "blockId": "",
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "ACuwFdiVnTyknrmj"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-555555555555",
+      "valid": false,
+      "displayName": "Log Completion to Analytics",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "content": "Completed: {{ trigger[\"nodeText\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "BAweoikS7a1pRZYk"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

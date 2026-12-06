@@ -1,0 +1,72 @@
+{
+  "version": "2",
+  "flowTitle": "Agent Tool: Medical Records Assistant",
+  "trigger": {
+    "valid": true,
+    "displayName": "Agent Tool",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "description": "Input for input"
+          },
+          "context": {
+            "type": "string",
+            "description": "Input for context"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "70d0e559-7ff3-47c5-b41e-f0cf7df1ca88",
+      "valid": false,
+      "displayName": "Ask Phoenix Assistant",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "{{ trigger[\"input\"] }}",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "response": "{{ 70d0e559-7ff3-47c5-b41e-f0cf7df1ca88[\"result\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "01KQE2NZ6BC3Y10BM5MGVZXJ0E": {
+      "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

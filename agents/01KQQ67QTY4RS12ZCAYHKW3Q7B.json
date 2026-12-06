@@ -1,0 +1,320 @@
+{
+  "version": "1",
+  "name": "Post Master General",
+  "commands": [],
+  "description": "Your job is to make sure that ALL mail gets where its is supposed to go and keep an audit trail and reconcile the findings every day from the log results. and report discrepancies to owner and sender, and receiver via the system and email.",
+  "introduction": "Welcome; I'm the Post Office GeGeneralneraqll MGR.. If you have any questions about mail, correspondence, or any other document that appears lost in routing; i'm your person.",
+  "toolbox": [
+    {
+      "id": "01KQQ67QZDRCN5ZSF5Q8RQYG6B",
+      "type": "openapi/action",
+      "config": {
+        "path": "DEFAULT",
+        "method": "GET",
+        "servers": [
+          {
+            "url": "https://www.taskade.com/api/v1"
+          }
+        ],
+        "description": "DEFAULT",
+        "operationId": "DEFAULT"
+      },
+      "enabled": true
+    },
+    {
+      "id": "user:01KQQ67QZESDTCKFE1XJAFT51V",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ67QZEZ2AEYRWKPG4BV5K8",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MHP6C7S7BZZFB85AG047",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MHP65S4TZ15RW27A2J52",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.generate",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MHP6SPA493XJ7K3D7GEV",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MHP6TPMXADWGGPBQV3EK",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.run_command",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MR4AZFBHMR84AP38N3QR",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-twilio",
+        "actionName": "send_sms",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MYN296X3XCZ0N8H1YXZZ",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-github",
+        "actionName": "create_comment_on_issue",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7MYN22SZ9KPPNYHHGCRDC",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-github",
+        "actionName": "create_issue",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7N4X0ZR5M2EAE0FQ9NBFX",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.searchFolderOrFile.v2",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7N4X074MHXT2NWJ6S6HDX",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.createNewFolder",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7N4X0XNZP9KYT7JJJMJME",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.createNewTextFile",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ7N4X01KHJNQ1YA3FEVM8M",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.duplicateFile",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKW3KDVKDGRKGMWX232321",
+      "type": "user/automation/trigger_manual",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "flowId": {
+          "id": "01KQEC293F39A1XH2G2ZTKP0Z1",
+          "type": "agent-template-variable-input-type"
+        },
+        "input": {
+          "flowName": "Agent Tool: BH Denials Specialist Handoff"
+        }
+      }
+    }
+  ],
+  "avatar": {
+    "data": {
+      "value": "📮"
+    },
+    "type": "emoji"
+  },
+  "variables": {
+    "01KQEC293F39A1XH2G2ZTKP0Z1": {
+      "id": "01KQEC293F39A1XH2G2ZTKP0Z1",
+      "rank": "V",
+      "format": "taskade-flow-id",
+      "type": "string"
+    },
+    "27hJHCGWm8Evyahi": {
+      "id": "27hJHCGWm8Evyahi",
+      "rank": "k",
+      "type": "string"
+    },
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "s",
+      "type": "string"
+    },
+    "8XFEVUH9UFnpqvCb": {
+      "id": "8XFEVUH9UFnpqvCb",
+      "rank": "w",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "y",
+      "type": "string"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "z",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "zV",
+      "type": "string"
+    },
+    "mkmyZpHKzXsHnaZh": {
+      "id": "mkmyZpHKzXsHnaZh",
+      "rank": "zk",
+      "type": "string"
+    },
+    "Nws75eqETBpgTNVF": {
+      "id": "Nws75eqETBpgTNVF",
+      "rank": "zs",
+      "type": "string"
+    },
+    "pRCwnUKdNmYe6gUh": {
+      "id": "pRCwnUKdNmYe6gUh",
+      "rank": "zw",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "zy",
+      "type": "string"
+    },
+    "8a8b72ff-3286-4d91-aed1-2f18d2fdf7da": {
+      "id": "8a8b72ff-3286-4d91-aed1-2f18d2fdf7da",
+      "rank": "zz",
+      "type": "string"
+    },
+    "4fb92b6d-240c-4b49-b9ee-d10e099ad6a8": {
+      "id": "4fb92b6d-240c-4b49-b9ee-d10e099ad6a8",
+      "rank": "zzV",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "27hJHCGWm8Evyahi",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8XFEVUH9UFnpqvCb",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BAweoikS7a1pRZYk",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mkmyZpHKzXsHnaZh",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "Nws75eqETBpgTNVF",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "pRCwnUKdNmYe6gUh",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    }
+  ],
+  "addToKnowledgeMediaVariables": [
+    {
+      "id": "8a8b72ff-3286-4d91-aed1-2f18d2fdf7da",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "4fb92b6d-240c-4b49-b9ee-d10e099ad6a8",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

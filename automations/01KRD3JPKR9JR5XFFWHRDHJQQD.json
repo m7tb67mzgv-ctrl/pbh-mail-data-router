@@ -1,0 +1,245 @@
+{
+  "version": "2",
+  "flowTitle": "📁 FL BCBS Folder → Intake & Route",
+  "trigger": {
+    "valid": false,
+    "displayName": "New File in FL BCBS Folder",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-piece-google-drive",
+      "pieceVersion": "1.0.0",
+      "triggerName": "new_fileV2",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "bb100001-0001-4001-b001-000000000001",
+      "valid": true,
+      "displayName": "Add Document to Taskade Media",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "url.addToMedia",
+        "input": {
+          "url": "{{ trigger[\"fileUrl\"] }}",
+          "emptyUrlBehavior": "fail"
+        }
+      }
+    },
+    {
+      "name": "bb100002-0002-4002-b002-000000000002",
+      "valid": true,
+      "displayName": "Classify FL BCBS Document",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.categorize",
+        "input": {
+          "input": "Classify this FL Blue Cross Blue Shield payer document based on filename: {{ trigger[\"file\"] }}",
+          "output": {
+            "type": "custom",
+            "schema": {
+              "type": "object",
+              "required": [
+                "documentType",
+                "priority"
+              ],
+              "properties": {
+                "priority": {
+                  "enum": [
+                    "urgent",
+                    "high",
+                    "normal",
+                    "low"
+                  ],
+                  "type": "string"
+                },
+                "documentType": {
+                  "enum": [
+                    "authorization_request",
+                    "claim_denial",
+                    "payment_eob",
+                    "medical_records_request",
+                    "prior_authorization",
+                    "eligibility_response",
+                    "correspondence",
+                    "documentation_request",
+                    "appeal_notice",
+                    "audit_request",
+                    "other"
+                  ],
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "bb100003-0003-4003-b003-000000000003",
+      "valid": false,
+      "displayName": "Create Intake Task — FL BCBS",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@pyr01": {
+              "data": {
+                "value": "opt-payer-flbcbs"
+              },
+              "rank": "3",
+              "fieldId": "@pyr01"
+            },
+            "@rec04": {
+              "data": {
+                "value": "{{ bb100002-0002-4002-b002-000000000002[\"priority\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@rec04"
+            },
+            "@rec05": {
+              "data": {
+                "value": "opt-received"
+              },
+              "rank": "1",
+              "fieldId": "@rec05"
+            },
+            "@rec06": {
+              "data": {
+                "value": "{{ bb100002-0002-4002-b002-000000000002[\"documentType\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@rec06"
+            }
+          },
+          "content": "[FL BCBS] {{ trigger[\"file\"] }}",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "ACuwFdiVnTyknrmj"
+          }
+        }
+      }
+    },
+    {
+      "name": "bb100004-0004-4004-b004-000000000004",
+      "valid": true,
+      "displayName": "Route by Priority",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "bb100005-0005-4005-b005-000000000005",
+          "valid": true,
+          "displayName": "🟢 Normal / Low",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": [
+            {
+              "name": "bb100006-0006-4006-b006-000000000006",
+              "valid": false,
+              "displayName": "Log to Daily Digest Queue",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec08": {
+                      "data": {
+                        "value": "📋 Queued — FL BCBS | {{ bb100002-0002-4002-b002-000000000002[\"priority\"] }} | {{ bb100002-0002-4002-b002-000000000002[\"documentType\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec08"
+                    }
+                  },
+                  "nodeId": "{{ bb100003-0003-4003-b003-000000000003[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "bb100007-0007-4007-b007-000000000007",
+          "valid": true,
+          "displayName": "🔴 Urgent / High — Alert",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "1e703d3b-2378-453b-a676-ab41327878c4",
+                        "data": "{{ bb100002-0002-4002-b002-000000000002[\"priority\"] }}",
+                        "comparator": "urgent"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "266f00c0-8ef7-4d4a-9b4c-f8788684f6d3",
+                        "data": "{{ bb100002-0002-4002-b002-000000000002[\"priority\"] }}",
+                        "comparator": "high"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "bb100008-0008-4008-b008-000000000008",
+              "valid": false,
+              "displayName": "Send Urgent FL BCBS Alert",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "1.0.0",
+                "actionName": "sendEmail",
+                "input": {
+                  "to": "intake-team@phoenixbehavioralhealthcare.com",
+                  "subject": "🔴 URGENT — FL BCBS: {{ trigger[\"file\"] }}",
+                  "bodyHtml": "<h2 style='color:#dc2626;'>⚠️ FL BCBS Urgent Document</h2><table style='border-collapse:collapse;width:100%;font-family:sans-serif;font-size:14px;'><tr><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Payer</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>FL Blue Cross Blue Shield</td></tr><tr><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Document</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>{{ trigger[\"file\"] }}</td></tr><tr style='background:#fef2f2;'><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Priority</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;color:#dc2626;font-weight:bold;'>{{ bb100002-0002-4002-b002-000000000002[\"priority\"] }}</td></tr><tr><td style='padding:10px 8px;font-weight:bold;'>Type</td><td style='padding:10px 8px;'>{{ bb100002-0002-4002-b002-000000000002[\"documentType\"] }}</td></tr></table>"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

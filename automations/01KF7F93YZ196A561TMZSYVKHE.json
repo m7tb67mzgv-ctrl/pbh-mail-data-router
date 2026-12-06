@@ -1,0 +1,159 @@
+{
+  "version": "2",
+  "flowTitle": "🔄 Auto-Route When Team Member Out",
+  "trigger": {
+    "valid": false,
+    "displayName": "When Record Assigned To Field Changes",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.custom_attribute_updated",
+      "input": {
+        "fieldId": "@rec06",
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "ACuwFdiVnTyknrmj"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "valid": false,
+      "displayName": "Find Assigned Team Member in Directory",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "tasks.find",
+        "input": {
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "BGexVH4WWFzKRHgp"
+          },
+          "rowsToReturn": "first_matching_row",
+          "noTasksFoundBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "b2c3d4e5-f6a7-8901-2345-678901bcdef0",
+      "valid": true,
+      "displayName": "Check Team Member Status",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "c3d4e5f6-a7b8-9012-3456-789012cdef01",
+          "valid": true,
+          "displayName": "Team Member Is Out → Find Backup",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_contains",
+                        "id": "bf81b0d1-12d7-40c3-8dad-cb00419ccaed",
+                        "data": "{{ a1b2c3d4-e5f6-7890-1234-567890abcdef[\"@tm05\"] }}",
+                        "comparator": "Out"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "d4e5f6a7-b8c9-0123-4567-890123def012",
+              "valid": false,
+              "displayName": "Find Backup Coverage Person",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "tasks.find",
+                "input": {
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "BGexVH4WWFzKRHgp"
+                  },
+                  "rowsToReturn": "first_matching_row",
+                  "noTasksFoundBehavior": "fail"
+                }
+              }
+            },
+            {
+              "name": "e5f6a7b8-c9d0-1234-5678-901234ef0123",
+              "valid": false,
+              "displayName": "Reassign to Backup Person",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec05": {
+                      "data": {
+                        "value": "opt-routing"
+                      },
+                      "rank": "1",
+                      "fieldId": "@rec05"
+                    },
+                    "@rec06": {
+                      "data": {
+                        "value": "{{ d4e5f6a7-b8c9-0123-4567-890123def012[\"@tm01\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec06"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "f6a7b8c9-d0e1-2345-6789-012345f01234",
+          "valid": true,
+          "displayName": "Team Member Available → No Action",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": []
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "BGexVH4WWFzKRHgp": {
+      "id": "BGexVH4WWFzKRHgp",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

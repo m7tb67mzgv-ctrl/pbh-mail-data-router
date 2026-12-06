@@ -1,0 +1,44 @@
+{
+  "version": "2",
+  "flowTitle": "Medical Records Assistant Automation",
+  "trigger": {
+    "valid": true,
+    "type": "WEBHOOK",
+    "settings": {
+      "input": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "690638fc-834e-4e22-88d7-b4464129bdbb",
+      "valid": false,
+      "displayName": "Ask Phoenix Assistant to Review Intake Queue",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "A new medical records intake request has been received. Please review the current intake queue, identify any urgent or overdue records, and provide a brief status summary with recommended next actions.",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "variables": {
+    "01KQE2NZ6BC3Y10BM5MGVZXJ0E": {
+      "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

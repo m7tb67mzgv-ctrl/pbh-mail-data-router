@@ -1,0 +1,823 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "28480915-8f24-453a-a286-4834dbbe55dd",
+        "text": {
+          "ops": [
+            {
+              "insert": "MASTER Timecards.xlsx (Copy)"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "abed90fa-c32b-451d-92c4-d6f55c4bd249",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Employee Work Hours Report"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "696efa69-658b-4bfe-a8dd-b663f0172610",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Location: WILDWOOD"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "8e68e500-d7a6-4e7c-87eb-af64112afba0",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Employee Employee ID Role/Title Pay Code Sun Mon Tue Wed Thu Fri Sat Week 1 Week 2 Pay Period Notes/Approval"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "8d95681d-86cc-4da7-ba54-60cc489952c9",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Critchett, Brooke 2806 Nurse 0 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "58759bcf-c52b-4feb-9f89-ba9aa4413636",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Daquila, Tammy 2974 DON 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "8464998c-bbc4-4b4b-8c5b-9c022d200030",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Davis, Lakenya 2978 BHT 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "7a7f554a-17b5-4dd1-bb8c-9e0437d83e95",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Demos, Jeremy 3023 Executive Director 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "d650edda-3a92-42b0-b8f0-de5fdb0e270d",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Edwards, Sonja 3191 Cook 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "0382182c-02c1-4b45-a90a-b49d4ba74fcd",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Essary, Rodger 3237 Client Service Coor. 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "1b8c1539-2732-4135-a950-6ba431100f51",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Figueroa, Natalia 3346 Nurse 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "e0b4413d-3302-4abf-b52b-2915544b27f5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Fisher, Kenneth 3371 Clinical Therapist 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "9eb97006-18cc-4730-b1f1-3a676e48fc90",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Freeney, Kyla 3398 Case Manager 0 0 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "95b231af-d62c-43ca-8f6a-b1b7d9c415b2",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Frizzell, Lori 3488        ...                     ...        ...   ...   ...   ...   ...   ...   ...   ...    ...    ...         ..."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "117b3ac8-fe26-406c-98df-a5ba0bc7c01f",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Total Hours (all employees):",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "870a785d-d494-4401-aaac-42405aff00cd",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 1: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "44131870-3b13-4908-9780-1068047b1d17",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 2: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "c7ddc0aa-194f-4d14-af5d-0867e503f6c6",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Location: ROCKLEDGE"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "2409738b-3432-4d1e-bb8a-f88cf6e074e5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "| Employee           ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       | |-------------------...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       | | Allen, Jeffrey    ...       Maintenance         ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       | | Barnes, Derinique ...       Nurse               ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       | | Blackshell, Jennifer...    Nurse               ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       ...       |"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "fd6aa9c7-28a3-4d22-b057-2a2b972d6d15",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Total Hours (all employees):",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "41c5a00c-9800-404e-b03b-388bd8dfa7cd",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 1: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "b634af2b-7932-4599-b013-551feaecf9a5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 2: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "a769bbb3-d376-4572-a6f3-4615ca428c8b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Location: JUPITER"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "eaabb09c-ea53-44e6-a2b9-7686be1d3623",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "| Employee           ...       Role/Title          Pay Code Sun Mon Tue Wed Thu Fri Sat Sun Mon Tue Wed Thu Fri Sat Week 1 Week 2 Pay Period Notes/Approval | |-------------------...      --------------------...      --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ---| | RODRIGUEZ, MELODY...      Medical Records      ....      .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... ....| | RODRIGUEZ, GELISA...      Billing Dept         ....      .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... ....|"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "e878d3ea-01b1-4144-9769-040eacccfe6b",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Total Hours (all employees):",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "30968b22-da21-4b1e-a7d9-b2a8d8d10143",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 1: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "18d595e2-6a42-4c3b-b8da-a29b14e2358c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 2: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "7dfc520b-a4ff-4d1b-b04d-cbd5ff6ec98c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Location: PSL"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "2b3a2b01-c294-424b-98c7-29bb42a828e3",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "| Employee           Employee ID Role/Title           Pay Code Sun Mon Tue Wed Thu Fri Sat Sun Mon Tue Wed Thu Fri Sat Week 1 Week 2 Pay Period Notes/Approval | |------------------- ----------- -------------------- --------- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ---- ---- ---- ---- ---- ---- ---- ----| | SCHELL, EVELYN    8254        Lead Clinical Therapist...      .... .... .... .... .... .... .... .... .... .... .... .... .... .... .... ....| | PETERSON, AARON   7130        Clinical Therapist    .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... .......... ..........|"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "a30be89a-bdec-471c-b1bb-f1bd8e12d248",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Total Hours (all employees):",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "ae7a7073-be6e-4a7a-83d2-8eca2db6b3f5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 1: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "e98dbc30-c2d5-4c6c-8adf-956d2206b589",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Week 2: 0"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "946ba525-e240-4e31-89f7-717a422689d1",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Note: The above tables are a representation of the employee work hours for different locations. All hours recorded are currently zero.",
+                          "attributes": {
+                            "italic": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "avatar": {
+      "type": "emoji",
+      "value": "⌨️"
+    }
+  }
+}

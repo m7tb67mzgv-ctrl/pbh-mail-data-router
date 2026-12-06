@@ -1,0 +1,89 @@
+{
+  "version": "2",
+  "flowTitle": "Agent Tool: Intake Flow Software Developer",
+  "trigger": {
+    "valid": true,
+    "displayName": "Agent Tool",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "task": {
+            "type": "string",
+            "description": "Input for task"
+          },
+          "context": {
+            "type": "string",
+            "description": "Input for context"
+          },
+          "priority": {
+            "type": "string",
+            "anyOf": [
+              {
+                "const": "critical",
+                "title": "Critical — blocking operations"
+              },
+              {
+                "const": "high",
+                "title": "High — needed soon"
+              },
+              {
+                "const": "normal",
+                "title": "Normal — standard queue"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "8a5482c8-60ec-4f8d-a525-711d826f06a6",
+      "valid": false,
+      "displayName": "Ask Meta Architect to Plan the Feature",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "Intake Flow Development Request\n\nTask: {{ trigger[\"task\"] }}\nPriority: {{ trigger[\"priority\"] }}\nContext: {{ trigger[\"context\"] }}\n\nPlease produce:\n1. A technical implementation plan for this intake flow change\n2. The specific Taskade field IDs, automation nodes, or app components affected\n3. Step-by-step instructions to implement\n4. Any test cases to verify the change is working correctly",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KJ0WQVCMB40APKE1WWYY7PV7"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "plan": "{{ 8a5482c8-60ec-4f8d-a525-711d826f06a6[\"result\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "01KJ0WQVCMB40APKE1WWYY7PV7": {
+      "id": "01KJ0WQVCMB40APKE1WWYY7PV7",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

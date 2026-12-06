@@ -1,0 +1,72 @@
+{
+  "version": "2",
+  "flowTitle": "Laboratory Documentation Trainer Automation",
+  "trigger": {
+    "valid": true,
+    "displayName": "Documentation Training Request",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "record_type": {
+            "type": "string",
+            "description": "Input for record_type"
+          },
+          "training_request": {
+            "type": "string",
+            "description": "Input for training_request"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "6636e255-096d-452c-984c-ed4d27aa8de4",
+      "valid": false,
+      "displayName": "Ask Lab Documentation Trainer",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "Training Request: {{ trigger[\"training_request\"] }}\n\nRecord Type: {{ trigger[\"record_type\"] }}",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KFYCXDGJ80Q2T1XYZ39K1Y3K"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "guidance": "{{ action[\"6636e255-096d-452c-984c-ed4d27aa8de4\"][\"result\"] }"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "01KFYCXDGJ80Q2T1XYZ39K1Y3K": {
+      "id": "01KFYCXDGJ80Q2T1XYZ39K1Y3K",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

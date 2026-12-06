@@ -1,0 +1,67 @@
+{
+  "version": "2",
+  "flowTitle": "Agent Tool: BH Denials Specialist Handoff",
+  "trigger": {
+    "valid": true,
+    "displayName": "BH Denial Case Handoff",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "payer": {
+            "type": "string",
+            "description": "Input for payer"
+          },
+          "urgency": {
+            "type": "string",
+            "description": "Input for urgency"
+          },
+          "appeal_level": {
+            "type": "string",
+            "description": "Input for appeal_level"
+          },
+          "denial_summary": {
+            "type": "string",
+            "description": "Input for denial_summary"
+          },
+          "denial_category": {
+            "type": "string",
+            "description": "Input for denial_category"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "f21d46ac-5ee8-4524-8401-3a69b699124e",
+      "valid": false,
+      "displayName": "Run BH Denials Specialist",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.run_command",
+        "input": {
+          "input": "Denial Case Handoff from Phoenix Assistant:\n\nPayer: {{ trigger[\"payer\"] }}\nDenial Category: {{ trigger[\"denial_category\"] }}\nAppeal Level: {{ trigger[\"appeal_level\"] }}\nUrgency: {{ trigger[\"urgency\"] }}\n\nSummary: {{ trigger[\"denial_summary\"] }}\n\nPlease analyze this denial, determine the best appeal strategy, draft talking points or an appeal letter outline, and recommend next steps.",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KRBH9BDJ8G324FWVP0T0VZ0G"
+          },
+          "commandId": ""
+        }
+      }
+    }
+  ],
+  "variables": {
+    "01KRBH9BDJ8G324FWVP0T0VZ0G": {
+      "id": "01KRBH9BDJ8G324FWVP0T0VZ0G",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

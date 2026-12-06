@@ -1,0 +1,207 @@
+{
+  "version": "2",
+  "flowTitle": "Availity Medical Records Sync",
+  "trigger": {
+    "valid": true,
+    "displayName": "Daily Availity Sync - 6 AM",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.daily",
+      "input": {
+        "timezone": "America/Chicago",
+        "timeOfDay": "6:00 AM"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-111111111111",
+      "valid": false,
+      "displayName": "Fetch New Requests from Availity",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-http",
+        "pieceVersion": "1.0.0",
+        "actionName": "http.sendRequest",
+        "input": {
+          "url": "https://api.availity.com/availity/v1/medical-record-requests",
+          "method": "GET",
+          "headers": [
+            {
+              "Authorization": ""
+            },
+            {
+              "X-Api-Client-Id": "AVAILITY_CLIENT_ID"
+            },
+            {
+              "X-Api-Client-Secret": ""
+            },
+            {
+              "Accept": "application/json"
+            },
+            {
+              "Content-Type": "application/json"
+            }
+          ],
+          "queryParams": [
+            {
+              "npi": "AVAILITY_NPI"
+            },
+            {
+              "payerId": "AVAILITY_PAYER_ID"
+            },
+            {
+              "status": "pending"
+            }
+          ],
+          "responseType": "json"
+        },
+        "scrubbedSecretInputKeys": [
+          "headers"
+        ]
+      }
+    },
+    {
+      "name": "f0ccff2a-aa9d-45c2-950b-3761ad0f23fd",
+      "valid": true,
+      "displayName": "Parse & Normalise Availity Records",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.categorize",
+        "input": {
+          "input": "{{ a1b2c3d4-e5f6-7890-abcd-111111111111[\"data\"] }}",
+          "output": {
+            "type": "custom",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "patientName",
+                  "recordId",
+                  "requestDate",
+                  "priority",
+                  "documentType",
+                  "payerName",
+                  "notes"
+                ],
+                "properties": {
+                  "notes": {
+                    "type": "string"
+                  },
+                  "priority": {
+                    "enum": [
+                      "critical",
+                      "high",
+                      "normal",
+                      "low"
+                    ],
+                    "type": "string"
+                  },
+                  "recordId": {
+                    "type": "string"
+                  },
+                  "payerName": {
+                    "type": "string"
+                  },
+                  "patientName": {
+                    "type": "string"
+                  },
+                  "requestDate": {
+                    "type": "string"
+                  },
+                  "documentType": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "prompt": "You are processing a JSON response from the Availity medical records API. Extract the array of pending record requests and normalise each into a clean object with these fields: patientName (string), recordId (string), requestDate (string ISO8601), priority (one of: critical, high, normal, low — infer from urgency/type), documentType (string), payerName (string), notes (string). Return ONLY a valid JSON array of these objects. If the response contains no records or is an error, return an empty array []."
+        }
+      }
+    },
+    {
+      "name": "a65101e8-1f32-4924-95b7-7654e2fd4f8c-outer",
+      "valid": true,
+      "displayName": "For Each Availity Record",
+      "type": "LOOP",
+      "settings": {},
+      "iteration": {
+        "name": "a65101e8-1f32-4924-95b7-7654e2fd4f8c",
+        "valid": true,
+        "displayName": "For Each Availity Record Iteration",
+        "type": "LOOP_ITERATION",
+        "loopVariable": {
+          "type": "reference",
+          "path": [
+            "f0ccff2a-aa9d-45c2-950b-3761ad0f23fd"
+          ]
+        },
+        "actions": [
+          {
+            "name": "1d4005db-7128-4a0c-a7e6-8def2aa51f65",
+            "valid": false,
+            "displayName": "Create Intake Task in Medical Records",
+            "type": "PIECE",
+            "settings": {
+              "pieceName": "@taskade/automade-internalpiece-taskade",
+              "pieceVersion": "1.0.0",
+              "actionName": "task.create",
+              "input": {
+                "fields": {
+                  "@rec01": {
+                    "data": {
+                      "value": "{{ a65101e8-1f32-4924-95b7-7654e2fd4f8c-loop[\"currentElement\"] }}"
+                    },
+                    "rank": "0",
+                    "fieldId": "@rec01"
+                  },
+                  "@rec02": {
+                    "data": {
+                      "value": "{{ a65101e8-1f32-4924-95b7-7654e2fd4f8c-loop[\"currentElement\"] }}"
+                    },
+                    "rank": "1",
+                    "fieldId": "@rec02"
+                  },
+                  "@rec05": {
+                    "data": {
+                      "value": "opt-received"
+                    },
+                    "rank": "2",
+                    "fieldId": "@rec05"
+                  },
+                  "@rec08": {
+                    "data": {
+                      "value": "Payer: {{ a65101e8-1f32-4924-95b7-7654e2fd4f8c-loop[\"currentElement\"] }} | {{ a65101e8-1f32-4924-95b7-7654e2fd4f8c-loop[\"currentElement\"] }} | Source: Availity Sync"
+                    },
+                    "rank": "3",
+                    "fieldId": "@rec08"
+                  }
+                },
+                "content": "{{ a65101e8-1f32-4924-95b7-7654e2fd4f8c-loop[\"currentElement\"] }} — {{ a65101e8-1f32-4924-95b7-7654e2fd4f8c-loop[\"currentElement\"] }}",
+                "position": "afterbegin",
+                "projectId": {
+                  "type": "flow-template-variable-input-type",
+                  "id": "ACuwFdiVnTyknrmj"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

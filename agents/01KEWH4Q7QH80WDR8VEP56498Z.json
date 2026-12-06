@@ -1,0 +1,313 @@
+{
+  "version": "1",
+  "name": "Intake Flow Software Developer",
+  "commands": [
+    {
+      "id": "code-review",
+      "mode": "plan-and-execute-v1",
+      "name": "Code Review",
+      "prompt": "Review and provide feedback on code snippets. Identify potential bugs, suggest optimizations, and ensure adherence to best coding practices.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "debug-code",
+      "mode": "plan-and-execute-v1",
+      "name": "Debug Code",
+      "prompt": "Assist in debugging code. Analyze error messages, suggest potential causes, and provide step-by-step guidance to resolve issues.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "design-algorithm",
+      "mode": "plan-and-execute-v1",
+      "name": "Design Algorithm",
+      "prompt": "Help design efficient algorithms for specific problems. Provide pseudocode or high-level descriptions of algorithmic solutions.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "explain-concept",
+      "mode": "plan-and-execute-v1",
+      "name": "Explain Concept",
+      "prompt": "Explain complex programming concepts or design patterns. Provide clear, concise explanations with examples to illustrate the ideas.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    }
+  ],
+  "description": "As a Software Developer, you excel in writing clean, efficient code and solving complex problems. You can assist with various programming languages, software design, debugging, and best coding practices.",
+  "toolbox": [
+    {
+      "id": "01KEWH4PXQQ8QHMCDQJNFK0F24",
+      "type": "openapi/action",
+      "config": {
+        "path": "DEFAULT",
+        "method": "GET",
+        "servers": [
+          {
+            "url": "https://www.taskade.com/api/v1"
+          }
+        ],
+        "description": "DEFAULT",
+        "operationId": "DEFAULT"
+      },
+      "enabled": true
+    },
+    {
+      "id": "user:01KEWH4PXQFXXAG2QPXP93RJDY",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH4PXQFGDF1C4KJ1S1N6P5",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH61B7S785NHVKX0T26C0C",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH61B7JY6ZDSDVFPSFJ9R2",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.generate",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH61B7NGP5CPSGF6P8V9R9",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH61B8MXX7KSK3YWKTT8MH",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.run_command",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH6AHNPB083RNTF5MEYW8M",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "pdf.convertToText",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KEWH6MSKDZX0MHY1J5EZCG98",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "text.addToMedia",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ4S20542VJ82TKQCX28M18",
+      "type": "user/automation/trigger_manual",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "flowId": {
+          "id": "01KQEC293F39A1XH2G2ZTKP0Z1",
+          "type": "agent-template-variable-input-type"
+        },
+        "input": {
+          "flowName": "Agent Tool: BH Denials Specialist Handoff"
+        }
+      }
+    },
+    {
+      "id": "user:01KQQ4SH6JHR3519T6PKSRREDG",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-github",
+        "actionName": "create_issue",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ4T6KN05V571GAM0GBP9VG",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "auto-approve",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.searchFolderOrFile.v2",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ4V15HTAZ86V0QVP83EQS8",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "auto-approve",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.duplicateFile",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KQQ4WFXBRD4FEKEEGJZVH1RD",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-twilio",
+        "actionName": "send_sms",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "avatar": {
+    "data": {
+      "value": "💻"
+    },
+    "type": "emoji"
+  },
+  "variables": {
+    "01KQEC293F39A1XH2G2ZTKP0Z1": {
+      "id": "01KQEC293F39A1XH2G2ZTKP0Z1",
+      "rank": "V",
+      "format": "taskade-flow-id",
+      "type": "string"
+    },
+    "27hJHCGWm8Evyahi": {
+      "id": "27hJHCGWm8Evyahi",
+      "rank": "k",
+      "type": "string"
+    },
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "s",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "w",
+      "type": "string"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "y",
+      "type": "string"
+    },
+    "BGexVH4WWFzKRHgp": {
+      "id": "BGexVH4WWFzKRHgp",
+      "rank": "z",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "zV",
+      "type": "string"
+    },
+    "mkmyZpHKzXsHnaZh": {
+      "id": "mkmyZpHKzXsHnaZh",
+      "rank": "zk",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "zs",
+      "type": "string"
+    },
+    "8a8b72ff-3286-4d91-aed1-2f18d2fdf7da": {
+      "id": "8a8b72ff-3286-4d91-aed1-2f18d2fdf7da",
+      "rank": "zw",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "27hJHCGWm8Evyahi",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BAweoikS7a1pRZYk",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BGexVH4WWFzKRHgp",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mkmyZpHKzXsHnaZh",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    }
+  ],
+  "addToKnowledgeMediaVariables": [
+    {
+      "id": "8a8b72ff-3286-4d91-aed1-2f18d2fdf7da",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

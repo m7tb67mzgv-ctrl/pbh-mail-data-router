@@ -1,0 +1,16 @@
+{
+  "version": "2",
+  "flowTitle": "AI-Powered Task Completion Flow",
+  "trigger": {
+    "valid": true,
+    "displayName": "Task Completed",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.completed",
+      "input": {}
+    }
+  },
+  "actions": []
+}

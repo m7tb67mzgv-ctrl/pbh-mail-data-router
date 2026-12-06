@@ -1,0 +1,928 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c3d4e5f6-a7b8-9012-cdef-000000000003",
+        "text": {
+          "ops": [
+            {
+              "insert": "🔄 Routing Rules & Logic"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "5ab567b5-8ff2-4b0b-8c33-7ba0bc752cfa",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Status Change: Hold Checklist",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "3456d2cc-61fb-4af9-9bc0-928f6ef61349",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Set Status to Hold - Med Records Sent to Insurance OR Hold - Appeals Sent to Insurance.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "0b0cfd7b-042a-4e77-955f-698264b39978",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Select Hold Reason (Waiting on Payer / Waiting on Acknowledgement / Additional Docs Requested / Payer Portal Issue / Other).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "44493aa8-c34e-4225-a9d3-a1d2fe2ffb38",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Set Hold Started At = now.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "6e3af55c-d4dc-44da-922f-6226ff0052e4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Clear Hold Ended At (leave blank while on hold).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d5b61182-14b3-4093-84c4-4f464c6d857a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Add a brief internal note (no PHI): what was sent, where (e.g., Availity), and what you’re waiting for.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b922e8d6-9bb0-41bb-81e8-fc0c12cfda8c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "SLA: Hold pauses SLA clock until record leaves Hold.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b790b4dd-4ac4-4618-9d0a-1f7d254907e5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "When leaving Hold: set Hold Ended At = now; do not change Hold Started At.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "d4e5f6a7-b8c9-0123-def0-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Critical Priority Records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "e5f6a7b8-c9d0-1234-ef01-000000000005",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Route immediately to Escalation Manager",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f6a7b8c9-d0e1-2345-f012-000000000006",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Send notification to Executive Management",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a7b8c9d0-e1f2-3456-0123-000000000007",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Legal Review Records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b8c9d0e1-f2a3-4567-1234-000000000008",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Assign to Legal Team based on case type",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c9d0e1f2-a3b4-5678-2345-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Consultation Records",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d0e1f2a3-b4c5-6789-3456-000000000010",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Match to consultant by specialty",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "0c832767-6eae-4ee3-bdd6-3879ade7cf0c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "claim_denial → billing [auto]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_denials\",\"documentType\":\"claim_denial\",\"department\":\"billing\",\"action\":\"auto\",\"priority\":\"high\",\"enabled\":true,\"keywords\":[\"denial\",\"denied\",\"rejected\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6d5ed047-adb8-4a89-af7d-621d5f1e2236",
+            "text": {
+              "ops": [
+                {
+                  "insert": "authorization_request → authorization [auto]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_auth\",\"documentType\":\"authorization_request\",\"department\":\"authorization\",\"action\":\"auto\",\"priority\":\"urgent\",\"enabled\":true,\"keywords\":[\"authorization\",\"auth\",\"prior auth\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "5a122310-c487-4cf6-b657-604eaf925624",
+            "text": {
+              "ops": [
+                {
+                  "insert": "payment_eob → billing [auto]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_payment\",\"documentType\":\"payment_eob\",\"department\":\"billing\",\"action\":\"auto\",\"priority\":\"normal\",\"enabled\":true,\"keywords\":[\"payment\",\"eob\",\"remittance\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7fd03e68-afcf-4ffd-84dd-35a463793359",
+            "text": {
+              "ops": [
+                {
+                  "insert": "medical_records_request → medical_records [auto]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_medical_records\",\"documentType\":\"medical_records_request\",\"department\":\"medical_records\",\"action\":\"auto\",\"priority\":\"high\",\"enabled\":true,\"keywords\":[\"medical records\",\"chart\",\"documentation\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "64700ef6-ab1d-43d6-9c24-6ba00706d146",
+            "text": {
+              "ops": [
+                {
+                  "insert": "documentation_request → clinical [review]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_doc_request\",\"documentType\":\"documentation_request\",\"department\":\"clinical\",\"action\":\"review\",\"priority\":\"high\",\"enabled\":true,\"keywords\":[\"documentation\",\"additional information\",\"supporting docs\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0bee929f-65cb-4e98-92a5-2a18be3c12eb",
+            "text": {
+              "ops": [
+                {
+                  "insert": "appeal_notice → appeals [auto]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_appeals\",\"documentType\":\"appeal_notice\",\"department\":\"appeals\",\"action\":\"auto\",\"priority\":\"urgent\",\"enabled\":true,\"keywords\":[\"appeal\",\"reconsideration\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "83c27652-f752-42a9-874f-540cece88e78",
+            "text": {
+              "ops": [
+                {
+                  "insert": "audit_request → compliance [review]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_audit\",\"documentType\":\"audit_request\",\"department\":\"compliance\",\"action\":\"review\",\"priority\":\"urgent\",\"enabled\":true,\"keywords\":[\"audit\",\"review\",\"compliance\"],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "a3a61c91-726d-4e90-a5e3-2c24bd569550",
+            "text": {
+              "ops": [
+                {
+                  "insert": "correspondence → unassigned [manual]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"id\":\"rule_default_correspondence\",\"documentType\":\"correspondence\",\"department\":\"unassigned\",\"action\":\"manual\",\"priority\":\"normal\",\"enabled\":true,\"keywords\":[],\"createdAt\":\"2026-04-14T16:16:01.768Z\",\"modifiedAt\":\"2026-04-14T16:16:01.768Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3f2ec301-632b-4678-8ef7-e1164d74db3c",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[settings] App Configuration"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"AppSettings\",\"slaThresholds\":{\"warningHours\":12,\"criticalHours\":4,\"showHeaderStrip\":true,\"audioAlerts\":false,\"pollIntervalSeconds\":60},\"emailNotifications\":{\"enabled\":true,\"breachRecipient\":\"\",\"criticalRecipient\":\"\",\"summaryRecipient\":\"\",\"sendOnBreach\":true,\"sendOnCritical\":true,\"sendDailyDigest\":false,\"digestTime\":\"08:00\",\"ccDepartmentHead\":true,\"senderName\":\"Phoenix Med Records System\"},\"portalCredentials\":[{\"id\":\"cred_availity_prod\",\"name\":\"Availity Production\",\"type\":\"availity\",\"endpoint\":\"https://api.availity.com\",\"clientId\":\"\",\"clientSecretMasked\":\"\",\"organizationId\":\"\",\"environment\":\"production\",\"isActive\":true,\"lastVerified\":null,\"notes\":\"Primary clearinghouse connection for electronic claim attachments.\"},{\"id\":\"cred_availity_sandbox\",\"name\":\"Availity Sandbox\",\"type\":\"availity\",\"endpoint\":\"https://api.availity.com\",\"clientId\":\"\",\"clientSecretMasked\":\"\",\"organizationId\":\"\",\"environment\":\"sandbox\",\"isActive\":false,\"lastVerified\":null,\"notes\":\"Use for testing integrations before pushing to production.\"}],\"notificationChannels\":{\"email\":true,\"slack\":false,\"slackWebhookUrl\":\"\",\"msTeams\":false,\"msTeamsWebhookUrl\":\"\",\"sms\":false,\"smsRecipient\":\"\"},\"fontSize\":\"xl\",\"lastSaved\":\"2026-06-07T16:58:16.721Z\",\"version\":1}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "24d1b562-7932-4acf-a9d5-dc6f76518c25",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Anthem Blue Cross | claim_denial → appeals [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_anthem_denial\",\"payer\":\"Anthem Blue Cross\",\"documentType\":\"claim_denial\",\"department\":\"appeals\",\"submissionMethod\":\"availity_api\",\"action\":\"review_then_submit\",\"priority\":\"urgent\",\"slaHours\":24,\"enabled\":false,\"requiresDualReview\":true,\"notes\":\"Anthem denials require appeals team review + dual sign-off before resubmission via Availity.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-06-09T21:51:42.643Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8cd31d62-f630-4e6b-af15-1c6c6fa17470",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Anthem Blue Cross | authorization_request → authorization [auto_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_anthem_auth\",\"payer\":\"Anthem Blue Cross\",\"documentType\":\"authorization_request\",\"department\":\"authorization\",\"submissionMethod\":\"availity_api\",\"action\":\"auto_submit\",\"priority\":\"urgent\",\"slaHours\":4,\"enabled\":true,\"requiresDualReview\":false,\"notes\":\"Anthem prior auth requests submit automatically via Availity. SLA: 4 hours.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0875de32-8d43-4cfe-941b-45486bb427c7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] UnitedHealthcare | medical_records_request → medical_records [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_uhc_records\",\"payer\":\"UnitedHealthcare\",\"documentType\":\"medical_records_request\",\"department\":\"medical_records\",\"submissionMethod\":\"availity_api\",\"action\":\"review_then_submit\",\"priority\":\"high\",\"slaHours\":48,\"enabled\":true,\"requiresDualReview\":false,\"notes\":\"UHC medical record requests go to Medical Records for prep before Availity submission.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2376efa0-c9a3-47b2-a683-ffcaac23cc6f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] UnitedHealthcare | claim_denial → appeals [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_uhc_denial\",\"payer\":\"UnitedHealthcare\",\"documentType\":\"claim_denial\",\"department\":\"appeals\",\"submissionMethod\":\"availity_api\",\"action\":\"review_then_submit\",\"priority\":\"urgent\",\"slaHours\":48,\"enabled\":true,\"requiresDualReview\":true,\"notes\":\"UHC has a 90-day appeal window. Dual review required for all denial resubmissions.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "0b59f24b-d497-4678-af19-70117f75f6e7",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Aetna | prior_authorization → authorization [auto_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_aetna_prior_auth\",\"payer\":\"Aetna\",\"documentType\":\"prior_authorization\",\"department\":\"authorization\",\"submissionMethod\":\"availity_api\",\"action\":\"auto_submit\",\"priority\":\"urgent\",\"slaHours\":2,\"enabled\":true,\"requiresDualReview\":false,\"notes\":\"Aetna prior auth — urgent SLA. Auto-submit via Availity immediately on receipt.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "2e09e2a2-f36f-46eb-801f-b6851c216002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Aetna | documentation_request → clinical [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_aetna_documentation\",\"payer\":\"Aetna\",\"documentType\":\"documentation_request\",\"department\":\"clinical\",\"submissionMethod\":\"availity_api\",\"action\":\"review_then_submit\",\"priority\":\"high\",\"slaHours\":72,\"enabled\":true,\"requiresDualReview\":false,\"notes\":\"Aetna documentation requests routed to Clinical for physician notes before submission.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6f4f86a2-86de-4977-9b5b-2725ae4f3cc4",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Medicare | medical_records_request → compliance [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_medicare_records\",\"payer\":\"Medicare\",\"documentType\":\"medical_records_request\",\"department\":\"compliance\",\"submissionMethod\":\"mail\",\"action\":\"review_then_submit\",\"priority\":\"urgent\",\"slaHours\":24,\"enabled\":true,\"requiresDualReview\":true,\"notes\":\"Medicare record requests require Compliance review and physical mail submission. CRITICAL: 30-day Florida deadline.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "203c856c-22bf-4bd8-98b2-ca07780ac0d3",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Medicare | audit_request → compliance [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_medicare_audit\",\"payer\":\"Medicare\",\"documentType\":\"audit_request\",\"department\":\"compliance\",\"submissionMethod\":\"mail\",\"action\":\"review_then_submit\",\"priority\":\"urgent\",\"slaHours\":12,\"enabled\":true,\"requiresDualReview\":true,\"notes\":\"Medicare RAC/CERT audits — Compliance + executive leadership must review. Physical mail only.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "8e700f01-a037-4e2a-8185-ded6da69adbf",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] Medicaid | authorization_request → authorization [review_then_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_medicaid_auth\",\"payer\":\"Medicaid\",\"documentType\":\"authorization_request\",\"department\":\"authorization\",\"submissionMethod\":\"payer_portal\",\"action\":\"review_then_submit\",\"priority\":\"high\",\"slaHours\":24,\"enabled\":true,\"requiresDualReview\":false,\"notes\":\"Medicaid auth requests require manual portal submission. Availity not supported for FL Medicaid.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "6b9b27c5-15b2-4aee-8f15-15f2559ae403",
+            "text": {
+              "ops": [
+                {
+                  "insert": "[portal] * | payment_eob → billing [auto_submit]"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "note": {
+                "type": "text/markdown",
+                "value": "{\"__type\":\"InsurancePortalRule\",\"id\":\"portal_wildcard_eob\",\"payer\":\"*\",\"documentType\":\"payment_eob\",\"department\":\"billing\",\"submissionMethod\":\"availity_api\",\"action\":\"auto_submit\",\"priority\":\"normal\",\"slaHours\":0,\"enabled\":true,\"requiresDualReview\":false,\"notes\":\"All EOBs auto-route to Billing. No SLA — informational only.\",\"createdAt\":\"2026-04-14T16:16:01.766Z\",\"modifiedAt\":\"2026-04-14T16:16:01.766Z\"}"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "✨"
+    }
+  }
+}

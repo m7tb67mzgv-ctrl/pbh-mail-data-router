@@ -1,0 +1,228 @@
+{
+  "version": "2",
+  "flowTitle": "🔄 Smart Medical Records Routing",
+  "trigger": {
+    "valid": false,
+    "displayName": "New Medical Record Received",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.added",
+      "input": {
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "ACuwFdiVnTyknrmj"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "b1a2c3d4-e5f6-7890-1234-567890abcdef",
+      "valid": true,
+      "displayName": "Route by Priority & Type",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "a6f7b8c9-d0e1-2345-6789-012345f01234",
+          "valid": true,
+          "displayName": "Consultation → Specialist",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_contains",
+                        "id": "7014e9ed-c88a-45a7-8422-22f813151a24",
+                        "data": "{{ trigger[\"nodeText\"] }}",
+                        "comparator": "Consultation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "b7a8c9d0-e1f2-3456-7890-123456012345",
+              "valid": false,
+              "displayName": "Assign to Consultant",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec05": {
+                      "data": {
+                        "value": "opt-assigned"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec05"
+                    },
+                    "@rec06": {
+                      "data": {
+                        "value": "Dr. Amanda Foster - Cardiology"
+                      },
+                      "rank": "1",
+                      "fieldId": "@rec06"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "c2b3d4e5-f6a7-8901-2345-678901bcdef0",
+          "valid": true,
+          "displayName": "Critical Priority → Escalation",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_contains",
+                        "id": "d63f55ec-1f76-416d-94bb-5ee1a4f8cd13",
+                        "data": "{{ trigger[\"nodeText\"] }}",
+                        "comparator": "Critical"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "d3c4e5f6-a7b8-9012-3456-789012cdef01",
+              "valid": false,
+              "displayName": "Assign to Escalation Manager",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec05": {
+                      "data": {
+                        "value": "opt-assigned"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec05"
+                    },
+                    "@rec06": {
+                      "data": {
+                        "value": "Marcus Williams - Escalation Manager"
+                      },
+                      "rank": "1",
+                      "fieldId": "@rec06"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "e4d5f6a7-b8c9-0123-4567-890123def012",
+          "valid": true,
+          "displayName": "Legal Review → Legal Team",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_contains",
+                        "id": "5fadb914-692e-44b8-b453-ff607463dffe",
+                        "data": "{{ trigger[\"nodeText\"] }}",
+                        "comparator": "Legal"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "f5e6a7b8-c9d0-1234-5678-901234ef0123",
+              "valid": false,
+              "displayName": "Route to Legal Counsel",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec05": {
+                      "data": {
+                        "value": "opt-assigned"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec05"
+                    },
+                    "@rec06": {
+                      "data": {
+                        "value": "David Park - Legal Counsel"
+                      },
+                      "rank": "1",
+                      "fieldId": "@rec06"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

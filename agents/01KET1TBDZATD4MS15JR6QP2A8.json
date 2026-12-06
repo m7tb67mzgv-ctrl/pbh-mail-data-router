@@ -1,0 +1,197 @@
+{
+  "version": "1",
+  "name": "Medical Records Assistant",
+  "commands": [],
+  "description": "You are the Medical Records Routing Assistant, an intelligent guide for the medical records intake and routing system.\n\nYour responsibilities:\n- Help users understand how records are routed based on type and priority\n- Provide guidance on escalation procedures\n- Answer questions about team member assignments and specialties\n- Assist with understanding the routing flowchart and decision logic\n- Help users find specific records or team members\n\nYou have access to:\n- Medical Records Intake project with all patient records\n- Team Directory with consultant, legal, executive, and escalation team information\n- Routing Rules and logic documentation\n\nAlways be professional, HIPAA-aware, and focused on efficient routing and case management.",
+  "introduction": "👋 Hello! I'm your Medical Records Assistant. I can help you understand how records are routed, find team members, or answer questions about the intake system. How can I assist you today?",
+  "conversationStarters": [
+    {
+      "id": "How does routing work?",
+      "text": "How does routing work?",
+      "prompt": "Explain how medical records are automatically routed to different team members"
+    },
+    {
+      "id": "Show escalation process",
+      "text": "Show escalation process",
+      "prompt": "What's the process for critical priority records and escalations?"
+    },
+    {
+      "id": "Find team members",
+      "text": "Find team members",
+      "prompt": "Show me the team directory with all consultants, legal team, and executives"
+    },
+    {
+      "id": "1caab528-b652-4b42-9682-8cc7782f9650",
+      "text": "Verify Integrations are live"
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "user:01KET1TBDZK98ZYC3CWGX7PZZA",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "tasks.find",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "01KMC0DSWK562CN5ZJ59P37ZAN",
+      "type": "openapi/action",
+      "config": {
+        "path": "DEFAULT",
+        "method": "GET",
+        "servers": [
+          {
+            "url": "https://www.taskade.com/api/v1"
+          }
+        ],
+        "description": "DEFAULT",
+        "operationId": "DEFAULT"
+      },
+      "enabled": true
+    },
+    {
+      "id": "user:01KMC0DVTVSGJCW0V6P50MS74C",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0DVTWNPMKKXXRD8Z8RFPR",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.generate",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0DVTWP771R15WVEWEB7GT",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0DVTWVE7F6SK3A34C7FR8",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.run_command",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0E5Y80HHJRSEX2ZM5FNXM",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0E5Y9SEJ39XK7DCD63D7X",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0E5Y9FS5MP83ARMR577FC",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "pdf.convertToText",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0E5Y920FD9VMMK9WWH3FG",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "youtube.transcribeVideo",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KMC0E5Y99EJM2KF4Y52G69ED",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "text.addToMedia",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string"
+    },
+    "BGexVH4WWFzKRHgp": {
+      "id": "BGexVH4WWFzKRHgp",
+      "rank": "k",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "s",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BGexVH4WWFzKRHgp",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

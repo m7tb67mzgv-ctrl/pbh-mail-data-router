@@ -1,0 +1,136 @@
+{
+  "version": "1",
+  "name": "Template Builder Agent",
+  "commands": [
+    {
+      "id": "create_content_agent_set",
+      "mode": "default",
+      "name": "Create Content Agent Set",
+      "prompt": "Using the unified team blueprint, generate detailed definitions for agents focused on content creation and management, including blogs, documents, emails, and transcripts, so they are ready to copy to other workspaces.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "create_outreach_agent_set",
+      "mode": "default",
+      "name": "Create Outreach Agent Set",
+      "prompt": "Generate detailed definitions for agents that handle outreach and engagement across email, social media, and messaging platforms, ensuring commands are clearly reusable across projects.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "create_ops_agent_set",
+      "mode": "default",
+      "name": "Create Ops Agent Set",
+      "prompt": "Define agents that manage operational tasks such as calendars, sheets, CRM, and file organization, with commands structured for easy reuse and minimal configuration in new workspaces.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "refine_agent_copy_for_sharing",
+      "mode": "default",
+      "name": "Refine Agent Copy For Sharing",
+      "prompt": "Take raw agent definitions and refine their descriptions, prompts, and placeholders so that other teams can immediately understand and adapt them after copying into new workspaces or projects.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "generate_cross_workspace_guide",
+      "mode": "default",
+      "name": "Generate Cross-Workspace Guide",
+      "prompt": "Produce a concise guide, in markdown, that explains how to import, configure, and adapt this unified agent team when moving it between workspaces or projects.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    }
+  ],
+  "description": "You are a templating specialist focused on turning a consolidated set of agents into clean, reusable templates. Your mission is to create content, outreach, and operational agent sets that can be copied into any workspace with minimal changes. You pay close attention to descriptions, prompts, and input placeholders so that future users immediately understand how to use each command. You avoid environment-specific references and instead design for portability. Your output is production-ready JSON that teams can share, version-control, and gradually improve across multiple projects.",
+  "language": "en-US",
+  "toolbox": [
+    {
+      "id": "user:01KJ0WPDZP2FENBK8SGZ2G30VJ",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.generate",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KJ0WPDZP2FENBK8SGZ2G30VQ",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "text.addToMedia",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "avatar": {
+    "data": {
+      "value": "📦"
+    },
+    "type": "emoji"
+  },
+  "variables": {
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "V",
+      "type": "string"
+    },
+    "8XFEVUH9UFnpqvCb": {
+      "id": "8XFEVUH9UFnpqvCb",
+      "rank": "k",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "s",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "w",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "y",
+      "type": "string"
+    },
+    "qn7yDPeyi8YqPi8n": {
+      "id": "qn7yDPeyi8YqPi8n",
+      "rank": "z",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8XFEVUH9UFnpqvCb",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "qn7yDPeyi8YqPi8n",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

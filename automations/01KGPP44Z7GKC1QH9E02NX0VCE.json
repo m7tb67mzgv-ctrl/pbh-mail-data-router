@@ -1,0 +1,142 @@
+{
+  "version": "2",
+  "flowTitle": "📧 Scanner Email → Auto-Process",
+  "trigger": {
+    "valid": true,
+    "displayName": "Scanner Email Received",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "mailhook",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "c1d2e3f4-g5h6-7890-ijkl-333333333333",
+      "valid": true,
+      "displayName": "Classify Document from Subject",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.categorize",
+        "input": {
+          "input": "Classify this document based on email subject: {{ trigger[\"subject\"] }}",
+          "output": {
+            "type": "custom",
+            "schema": {
+              "type": "object",
+              "required": [
+                "documentType",
+                "priority",
+                "routeTo"
+              ],
+              "properties": {
+                "routeTo": {
+                  "enum": [
+                    "Billing Department",
+                    "Authorization Team",
+                    "Medical Records Team",
+                    "Manual Review Queue"
+                  ],
+                  "type": "string"
+                },
+                "priority": {
+                  "enum": [
+                    "urgent",
+                    "high",
+                    "normal",
+                    "low"
+                  ],
+                  "type": "string"
+                },
+                "documentType": {
+                  "enum": [
+                    "authorization_request",
+                    "claim_denial",
+                    "payment_eob",
+                    "medical_records_request",
+                    "prior_authorization",
+                    "eligibility_response",
+                    "correspondence",
+                    "documentation_request",
+                    "appeal_notice",
+                    "audit_request",
+                    "other"
+                  ],
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "d2e3f4g5-h6i7-8901-jklm-444444444444",
+      "valid": false,
+      "displayName": "Create Intake Task",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@rec01": {
+              "data": {
+                "value": "{{ trigger[\"from\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@rec01"
+            },
+            "@rec04": {
+              "data": {
+                "value": "opt-high"
+              },
+              "rank": "1",
+              "fieldId": "@rec04"
+            },
+            "@rec05": {
+              "data": {
+                "value": "opt-received"
+              },
+              "rank": "2",
+              "fieldId": "@rec05"
+            },
+            "@rec08": {
+              "data": {
+                "value": "Scanner Email — {{ c1d2e3f4-g5h6-7890-ijkl-333333333333[\"documentType\"] }}"
+              },
+              "rank": "3",
+              "fieldId": "@rec08"
+            },
+            "@rec09": {
+              "data": {
+                "value": "{{ trigger[\"sendDate\"] }}"
+              },
+              "rank": "4",
+              "fieldId": "@rec09"
+            }
+          },
+          "content": "{{ trigger[\"subject\"] }}",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "ACuwFdiVnTyknrmj"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

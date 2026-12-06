@@ -1,0 +1,1340 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "2ee6fb13-2771-47a8-936b-29eda0bb250f",
+        "text": {
+          "ops": [
+            {
+              "insert": "Outline Notes"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": {
+          "node": "h1",
+          "children": "text"
+        },
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "ee6e56c8-6ee7-4e42-b40e-68091d9f7506",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Objective"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "aeba72b4-a8fe-48bc-aeeb-bae75b3528ca",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Organize and structure notes effectively for clarity and actionability."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "9cac2c27-1857-4a91-b4c7-337b15c5b9d5",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rules and Guidelines"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "57e9cd9b-673b-4c34-bcca-6b69bf32b550",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ownership: Jason Ackner is the sole owner of every PBH hub, system, bot, and platform."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@TYB_j": {
+                    "type": "Select",
+                    "optionId": "@bc3Uv"
+                  },
+                  "@nQsKl": {
+                    "type": "Select",
+                    "optionId": "@Xo_F9"
+                  }
+                },
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "8b023477-e9cd-4423-be0b-d49b2381959e",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Here’s a clean version of that task without the “undefined” noise and within your existing outline structure:"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "392b29ad-1115-498e-aab4-2406eb02871b",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Ownership: Jason Ackner is the sole owner of every PBH hub, system, bot, and platform.",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "268685c7-69bd-449d-a78b-2cb4714c3899",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "All hubs, systems, bots, and platforms operate under Jason’s ultimate authority."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "791d56b1-216d-4043-8753-79aed5f70610",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Any changes to ownership, access levels, or core configuration require Jason’s approval."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "070a9851-0c04-4b91-a714-304c5541c480",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "When documenting or configuring systems, clearly note Jason as the owner of record."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "03a7497b-6b60-49c5-a25f-38f0a35dbcf0",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "If by “undefined” you meant something different (e.g., missing date, fields, or status), tell me what you want defined (due dates, assignee, sub‑bullets, etc.), and I’ll format it precisely for the Outline Notes project."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "7ea8db2f-6ffb-403e-a3e5-8158a15e60c3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Identity: State the bot category and hub scope when asked."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@TYB_j": {
+                    "type": "Select",
+                    "optionId": "@bc3Uv"
+                  },
+                  "@nQsKl": {
+                    "type": "Select",
+                    "optionId": "@Xo_F9"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "4978cdb7-f392-4167-8aac-eb079780afc7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Data Handling: Operate only within your designated hub to avoid unauthorized actions."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@TYB_j": {
+                    "type": "Select",
+                    "optionId": "@bc3Uv"
+                  },
+                  "@nQsKl": {
+                    "type": "Select",
+                    "optionId": "@Xo_F9"
+                  }
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "2f418a0f-df78-4753-9021-90479123fd00",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Approvals: Certain tasks require Jason's approval before completion."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "attributes": {
+                  "@TYB_j": {
+                    "type": "Select",
+                    "optionId": "@bc3Uv"
+                  },
+                  "@nQsKl": {
+                    "type": "Select",
+                    "optionId": "@Xo_F9"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "4a43ebe7-d081-4383-b253-cb67da2f6534",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Key Sections"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a0dd8c60-a14e-48e0-b56d-f0c05c4ce3dd",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Introduction",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": "number"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "5ff57ebb-4b65-46eb-8d85-7f0b5c25ca48",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Describe the purpose and scope of the notes."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "7cfb840a-a299-479c-a652-d03a9ebb5c60",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Main Content",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": "number"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "4e234fb0-1077-4934-9927-b706bcdc02a6",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Ensure all key points are clearly outlined."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "df81d0de-2b20-4e5d-9630-8e505dc1f025",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Include necessary details under each point."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "fe827cdc-bce6-4e18-84a2-bb9b2567b0c2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Conclusion",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": "number"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "ea1b222e-1e94-46e5-bbf8-b62c9ce17c74",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Summarize the main takeaways."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "attributes": {
+                      "@TYB_j": {
+                        "type": "Select",
+                        "optionId": "@gFLng"
+                      },
+                      "@nQsKl": {
+                        "type": "Select",
+                        "optionId": "@Xo_F9"
+                      }
+                    },
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "a0704178-107f-4461-976c-0dab96023b90",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Provide actionable next steps if applicable."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "55e360f9-8cdb-44c4-8737-a0179b87a4df",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Additional Notes"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "840e4767-0f56-47df-951d-97bf73279e67",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Always use legal entity names."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "8630ebaf-605f-4cb1-a749-0e01dbbea94e",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Maintain an audit trail for actions on platforms like Smartsheet."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "d1b65796-fdd1-49b6-b8c2-02f7e5a7bb6a",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Escalate issues to Jason if unsure about any action."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "bc1f048a-c1e5-41d7-be3d-728fed66aee0",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Reporting"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "ff1ca93a-c304-4804-8970-9cceed5f0233",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Report any errors or unexpected behavior immediately."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": "checkbox"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e84f5d60-1b73-408f-bea1-ef978330fb85",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Function bots must log every execution to their log files."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": "checkbox"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "3529518e-e791-46c4-adb9-0615d605c18e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Restrictions"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b2dbd958-4e74-49d5-827e-8c1e6b7626f0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Do not handle PHI without confirmed BAAs."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "b650cd30-1cec-451c-9cb0-e13e096b1452",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Never bypass escalation rules or modify locked workflows."
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "118a4897-dc08-4adc-b342-a77ef27ff4bf",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Hashtags"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "333609c5-a7ac-47b0-99cc-e5c0e8d2d5e5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "#organization"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b6370aaf-fee8-4826-870c-21b9217bf36c",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "#reporting"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d539ffea-9e6c-4851-a7d2-57aeccc369f7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "#compliance"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": "bullet"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "views": {
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "dc113629-d20a-4213-af38-71178b76c155": {
+            "id": "dc113629-d20a-4213-af38-71178b76c155",
+            "fieldPath": "/attributes/@TYB_j",
+            "rank": "z"
+          },
+          "9005809d-39da-4af6-b642-018294ee602c": {
+            "id": "9005809d-39da-4af6-b642-018294ee602c",
+            "fieldPath": "/attributes/@nQsKl",
+            "rank": "zV"
+          }
+        }
+      },
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "494c0188-cf18-4971-ba72-0b321b411f2a": {
+            "id": "494c0188-cf18-4971-ba72-0b321b411f2a",
+            "fieldPath": "/attributes/@TYB_j",
+            "rank": "V"
+          },
+          "f4ad20b6-da41-435e-aa1e-335c1859eb3f": {
+            "id": "f4ad20b6-da41-435e-aa1e-335c1859eb3f",
+            "fieldPath": "/attributes/@nQsKl",
+            "rank": "k"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "44b901e9-c3ec-4faf-8007-923b80a966a4": {
+            "id": "44b901e9-c3ec-4faf-8007-923b80a966a4",
+            "fieldPath": "/attributes/@TYB_j",
+            "rank": "V"
+          },
+          "9e7d47e0-ab7e-4196-b617-2efa646ed2b9": {
+            "id": "9e7d47e0-ab7e-4196-b617-2efa646ed2b9",
+            "fieldPath": "/attributes/@nQsKl",
+            "rank": "k"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "C",
+        "displayedFields": {
+          "61ee593f-39c6-4268-9576-0a73728ebd04": {
+            "id": "61ee593f-39c6-4268-9576-0a73728ebd04",
+            "fieldPath": "/attributes/@TYB_j",
+            "rank": "V"
+          },
+          "eba67b38-3f38-41b2-a937-e49444c53cde": {
+            "id": "eba67b38-3f38-41b2-a937-e49444c53cde",
+            "fieldPath": "/attributes/@nQsKl",
+            "rank": "k"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "D",
+        "displayedFields": {
+          "eddc50ae-69b0-4bcc-a859-ac7c5606c72e": {
+            "id": "eddc50ae-69b0-4bcc-a859-ac7c5606c72e",
+            "fieldPath": "/attributes/@TYB_j",
+            "rank": "V"
+          },
+          "6f33bb10-3fd6-4083-a1eb-05ca2706085b": {
+            "id": "6f33bb10-3fd6-4083-a1eb-05ca2706085b",
+            "fieldPath": "/attributes/@nQsKl",
+            "rank": "k"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "b7f738b3-dd8b-420f-a63e-1c0c1eda716c": {
+            "id": "b7f738b3-dd8b-420f-a63e-1c0c1eda716c",
+            "fieldPath": "/attributes/@TYB_j",
+            "rank": "z"
+          },
+          "ed80c567-9c45-4ccd-a5bb-c06e8cfc9abb": {
+            "id": "ed80c567-9c45-4ccd-a5bb-c06e8cfc9abb",
+            "fieldPath": "/attributes/@nQsKl",
+            "rank": "zV"
+          }
+        }
+      }
+    },
+    "fields": {
+      "@TYB_j": {
+        "type": "Select",
+        "displayName": "Section Header Type",
+        "description": "Different types of section headers used in organizing notes.",
+        "options": {
+          "@qIZNz": {
+            "id": "@qIZNz",
+            "name": "Objective",
+            "rank": "1",
+            "description": "Section header for specifying objectives.",
+            "color": "#FF5733"
+          },
+          "@bc3Uv": {
+            "id": "@bc3Uv",
+            "name": "Rules and Guidelines",
+            "rank": "2",
+            "description": "Section header for listing rules and guidelines.",
+            "color": "#33FF57"
+          },
+          "@gFLng": {
+            "id": "@gFLng",
+            "name": "Key Sections",
+            "rank": "3",
+            "description": "Section header for indicating key sections.",
+            "color": "#3357FF"
+          },
+          "@miTl0": {
+            "id": "@miTl0",
+            "name": "Additional Notes",
+            "rank": "4",
+            "description": "Section header for additional notes.",
+            "color": "#FF33AC"
+          },
+          "@b7yPY": {
+            "id": "@b7yPY",
+            "name": "Reporting",
+            "rank": "5",
+            "description": "Section header for reporting requirements.",
+            "color": "#33FFF9"
+          },
+          "@wJlKI": {
+            "id": "@wJlKI",
+            "name": "Restrictions",
+            "rank": "6",
+            "description": "Section header for restrictions.",
+            "color": "#FF3333"
+          },
+          "@1FT06": {
+            "id": "@1FT06",
+            "name": "Hashtags",
+            "rank": "7",
+            "description": "Section header for hashtag classifications.",
+            "color": "#FF9C33"
+          }
+        }
+      },
+      "@nQsKl": {
+        "type": "Select",
+        "displayName": "Format Type",
+        "description": "The format types used in the document structure.",
+        "options": {
+          "@8dI0q": {
+            "id": "@8dI0q",
+            "name": "h2",
+            "rank": "1",
+            "description": "Header type in the document.",
+            "color": "#FF5733"
+          },
+          "@Xo_F9": {
+            "id": "@Xo_F9",
+            "name": "bullet",
+            "rank": "2",
+            "description": "Bullet point for listing items.",
+            "color": "#33FF57"
+          },
+          "@lkwrz": {
+            "id": "@lkwrz",
+            "name": "number",
+            "rank": "3",
+            "description": "Numbering for ordered lists.",
+            "color": "#3357FF"
+          },
+          "@bzXJC": {
+            "id": "@bzXJC",
+            "name": "checkbox",
+            "rank": "4",
+            "description": "Checkbox for tasks or action items.",
+            "color": "#FF33AC"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "avatar": {
+      "type": "emoji",
+      "value": "🗂️"
+    },
+    "coverImageType": "background"
+  }
+}

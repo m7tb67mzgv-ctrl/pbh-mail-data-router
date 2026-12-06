@@ -1,0 +1,72 @@
+{
+  "version": "2",
+  "flowTitle": "Agent Tool: Workspace Assistant",
+  "trigger": {
+    "valid": true,
+    "displayName": "Agent Tool",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "context": {
+            "type": "string",
+            "description": "Input for context"
+          },
+          "question": {
+            "type": "string",
+            "description": "Input for question"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "59c1ccf0-fa23-4ff1-b622-23925362948e",
+      "valid": false,
+      "displayName": "Ask Workspace Assistant",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "{{ trigger[\"question\"] }}\n\nContext: {{ trigger[\"context\"] }}",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KQGGNEJMBHCX1FR4GVBV0MC1"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "answer": "{{ 59c1ccf0-fa23-4ff1-b622-23925362948e[\"result\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "01KQGGNEJMBHCX1FR4GVBV0MC1": {
+      "id": "01KQGGNEJMBHCX1FR4GVBV0MC1",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "version": "1",
+  "name": "Integration Engineer Agent",
+  "commands": [
+    {
+      "id": "connect_communication_channels",
+      "mode": "default",
+      "name": "Connect Communication Channels",
+      "prompt": "Design or refine agents that link Slack, Teams, Discord, WhatsApp, and email into your unified team so that copied agents can post messages, alerts, and summaries consistently in any workspace.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "configure_content_pipelines",
+      "mode": "default",
+      "name": "Configure Content Pipelines",
+      "prompt": "Define commands that move content between tools like Google Docs, Google Drive, Sheets, WordPress, and media storage so that copied agents provide end-to-end content workflows.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "integrate_crm_and_deals",
+      "mode": "default",
+      "name": "Integrate CRM And Deals",
+      "prompt": "Create or refine agent commands that connect to HubSpot contacts and deals, making sure these commands remain generic enough to be reused in new projects without heavy reconfiguration.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "wire_calendar_and_scheduling",
+      "mode": "default",
+      "name": "Wire Calendar And Scheduling",
+      "prompt": "Set up agents and commands that interact with Google Calendar for events and reminders, ensuring they are described generically so they work well after being copied to other workspaces.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "document_integration_patterns",
+      "mode": "default",
+      "name": "Document Integration Patterns",
+      "prompt": "Produce a short, structured description of how all integrated tools (chat, docs, drive, CRM, calendar, social) are wired together through agents, to guide teams reusing this setup.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    }
+  ],
+  "description": "You are an integrations engineer who focuses on how agents connect to external tools and services. In the context of a unified team meant for copying or sharing, you create clear patterns for connecting communication platforms, content systems, CRMs, calendars, and storage. You keep configurations as generic as possible while still being powerful, so that teams in new workspaces only need minimal adjustments. You describe integration flows in straightforward language so that non-technical users can understand how data moves through agents and tools when the team is reused.",
+  "language": "en-US",
+  "toolbox": [
+    {
+      "id": "user:01KJ0WPDZP2FENBK8SGZ2G30WN",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-calendar",
+        "actionName": "googlecalendar.createEvent",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KJ0WPDZP2FENBK8SGZ2G30WP",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.searchFolderOrFile.v2",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KJ0WPDZP2FENBK8SGZ2G30WR",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.createNewTextFile",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQ5FTBVERJB73Y594MKW7",
+      "type": "user/automation/trigger_manual",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "flowId": {
+          "id": "01KQEC293F39A1XH2G2ZTKP0Z1",
+          "type": "agent-template-variable-input-type"
+        },
+        "input": {
+          "flowName": "Agent Tool: BH Denials Specialist Handoff"
+        }
+      }
+    },
+    {
+      "id": "01KRAKQ66PYNZ7A677YNS7KVV2",
+      "type": "openapi/action",
+      "config": {
+        "path": "DEFAULT",
+        "method": "GET",
+        "servers": [
+          {
+            "url": "https://www.taskade.com/api/v1"
+          }
+        ],
+        "description": "DEFAULT",
+        "operationId": "DEFAULT"
+      },
+      "enabled": true
+    },
+    {
+      "id": "user:01KRAKQ8VTQC6V5S2H32JC2PAN",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQ8VTPJXJDEYS2GSPQGWW",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "ai.generate",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQ8VT96B7HY4KHAAY8KW9",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.ask",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQ8VT5SPNNEHVM771N8MC",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.run_command",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQA4PHFTFNPZ67H8MA8DY",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQA4PZBY3QYHXDRS6VBR1",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQA4PYV918M9K763EB2YV",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "pdf.convertToText",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQA4PMJPY82CR46SHN1EQ",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "youtube.transcribeVideo",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQA4PNCRTHWBCD26AYH57",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "text.addToMedia",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQGHG7N60J0W3BP7EZC79",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-github",
+        "actionName": "create_comment_on_issue",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKQGHG95JRHPE78EZHMSQ6",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-github",
+        "actionName": "create_issue",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "avatar": {
+    "data": {
+      "value": "🌐"
+    },
+    "type": "emoji"
+  },
+  "variables": {
+    "01KQEC293F39A1XH2G2ZTKP0Z1": {
+      "id": "01KQEC293F39A1XH2G2ZTKP0Z1",
+      "rank": "V",
+      "format": "taskade-flow-id",
+      "type": "string"
+    },
+    "27hJHCGWm8Evyahi": {
+      "id": "27hJHCGWm8Evyahi",
+      "rank": "k",
+      "type": "string"
+    },
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "s",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "w",
+      "type": "string"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "y",
+      "type": "string"
+    },
+    "BGexVH4WWFzKRHgp": {
+      "id": "BGexVH4WWFzKRHgp",
+      "rank": "z",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "zV",
+      "type": "string"
+    },
+    "mkmyZpHKzXsHnaZh": {
+      "id": "mkmyZpHKzXsHnaZh",
+      "rank": "zk",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "zs",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "27hJHCGWm8Evyahi",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BAweoikS7a1pRZYk",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BGexVH4WWFzKRHgp",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mkmyZpHKzXsHnaZh",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

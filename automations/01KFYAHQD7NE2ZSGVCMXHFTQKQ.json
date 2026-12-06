@@ -1,0 +1,177 @@
+{
+  "version": "2",
+  "flowTitle": "Overdue Escalation & SMS Alerts",
+  "trigger": {
+    "valid": true,
+    "displayName": "Check Every Hour for Overdue",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.hourly",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "a1e2d3c4-b5f6-7890-abcd-001122334455",
+      "valid": false,
+      "displayName": "Find All Open Intake Records",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "tasks.find",
+        "input": {
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "ACuwFdiVnTyknrmj"
+          },
+          "rowsToReturn": "all_matching_rows",
+          "noTasksFoundBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "11aa22bb-33cc-44dd-55ee-66ff77889900",
+      "valid": true,
+      "displayName": "Filter Out Completed Records",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.generate",
+        "input": {
+          "input": "{{ a1e2d3c4-b5f6-7890-abcd-001122334455[\"tasks\"] }}",
+          "prompt": "You are a data filter. You will receive a JSON array of task records. Return ONLY the records where the 'completed' field is false or missing. Remove any record where 'completed' is true. Return the result as a valid JSON array only — no explanation, no markdown, no code fences. If all records are completed, return an empty array []."
+        }
+      }
+    },
+    {
+      "name": "b2f3e4d5-c6a7-8901-bcde-112233445566",
+      "valid": true,
+      "displayName": "Summarise Overdue Records with AI",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.generate",
+        "input": {
+          "input": "{{ 11aa22bb-33cc-44dd-55ee-66ff77889900[\"result\"] }}",
+          "prompt": "You are a medical records escalation assistant for Phoenix Behavioral Healthcare.\n\nToday's date is: {{ trigger[\"triggerTime\"] }}\n\nYou will receive JSON data from Taskade using internal option IDs. Use this translation key:\n\nPRIORITY (@rec04 optionId):\n- opt-critical = CRITICAL\n- opt-high = HIGH\n- opt-medium = MEDIUM\n- opt-low = LOW\n\nSTATUS (@rec05 optionId):\n- opt-received = Received\n- opt-routing = Routing\n- opt-assigned = Assigned\n- opt-review = In Review\n- opt-complete = Complete\n\nCOMPANY (@7KNE0 optionId): 26a046aa=TCOA, 9239fb3a=BHC, 9d9296a8=OHM, 229f4309=NPS, 2b685369=OHS, 2362b12f=APS\n\nOther fields: @rec01=Patient Name, @rec02=Record ID, @rec06=Assigned To, @rec07=Intake Date, @rec08=Notes, text=record title\n\nESCALATION RULES — escalate a record if ANY of these are true:\n1. Priority optionId is opt-critical OR opt-high (always escalate, no date check needed)\n2. Status optionId is NOT opt-complete AND Intake Date (@rec07) is more than 3 days before today's date above\nIgnore any records where completed=true.\n\nIf records match, respond with EXACTLY this format and nothing else:\n\nEMAIL_BODY: [HTML table with columns: Record ID, Patient Name, Priority, Status, Assigned To, Intake Date, Company. Use inline style color red for CRITICAL rows, orange for HIGH rows. Include a H2 header: Overdue/Urgent Escalation Alert — Phoenix BHC]\n\nSMS_BODY: [Plain text under 160 chars. Example: PHOENIX BHC ALERT: 5 overdue (3 CRITICAL, 2 HIGH). Immediate review required.]\n\nIf no records match, respond with exactly: NO_ESCALATION_NEEDED"
+        }
+      }
+    },
+    {
+      "name": "c3e4f5a6-d7b8-9012-cdef-223344556677",
+      "valid": true,
+      "displayName": "Check if Escalation Needed",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "a7c8d9e0-b1f2-3456-abcd-667788990011",
+          "valid": true,
+          "displayName": "✅ No Escalation Needed",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": []
+        },
+        {
+          "name": "d4f5a6b7-e8c9-0123-defa-334455667788",
+          "valid": true,
+          "displayName": "🔴 Escalation Required",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_is_not_empty",
+                        "id": "fe543312-cb94-4a6d-b2f7-701942dbc78d",
+                        "data": "{{ b2f3e4d5-c6a7-8901-bcde-112233445566[\"result\"] }}",
+                        "comparator": ""
+                      },
+                      {
+                        "condition": "text_not_contains",
+                        "id": "dabcb94b-14dd-4162-8bd4-630e2decefc7",
+                        "data": "{{ b2f3e4d5-c6a7-8901-bcde-112233445566[\"result\"] }}",
+                        "comparator": "NO_ESCALATION_NEEDED"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "aa11bb22-cc33-dd44-ee55-ff6677889900",
+              "valid": true,
+              "displayName": "Extract SMS Body from AI Output",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-openai",
+                "pieceVersion": "1.0.0",
+                "actionName": "ai.generate",
+                "input": {
+                  "input": "{{ b2f3e4d5-c6a7-8901-bcde-112233445566[\"result\"] }}",
+                  "prompt": "Extract only the SMS_BODY section from the text below. Return ONLY the text that appears after 'SMS_BODY:' and before any next section. Strip the 'SMS_BODY:' label itself. Return nothing else — no explanation, no extra text, just the raw SMS message under 160 characters."
+                }
+              }
+            },
+            {
+              "name": "e5a6b7c8-f9d0-1234-efab-445566778899",
+              "valid": false,
+              "displayName": "Send Escalation Email Alert",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "1.0.0",
+                "actionName": "sendEmail",
+                "input": {
+                  "cc": "david.kniffin@phoenix-bhc.com, Brian.Quattlebaum@Phoenix-bhc.com",
+                  "to": "jasontackner@gmail.com",
+                  "subject": "🚨 Phoenix BHC — Overdue/Urgent Records Escalation Alert",
+                  "bodyHtml": "{{ b2f3e4d5-c6a7-8901-bcde-112233445566[\"result\"] }}"
+                }
+              }
+            },
+            {
+              "name": "f6b7c8d9-a0e1-2345-fabc-556677889900",
+              "valid": false,
+              "displayName": "Send Escalation SMS Alert",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-twilio",
+                "pieceVersion": "1.0.0",
+                "actionName": "send_sms",
+                "input": {
+                  "to": "+15618154478",
+                  "body": "{{ aa11bb22-cc33-dd44-ee55-ff6677889900[\"result\"] }}"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

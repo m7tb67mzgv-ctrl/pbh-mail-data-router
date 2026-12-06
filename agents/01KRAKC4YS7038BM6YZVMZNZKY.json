@@ -1,0 +1,142 @@
+{
+  "version": "1",
+  "name": "",
+  "commands": [],
+  "description": "",
+  "toolbox": [
+    {
+      "id": "01KRAKC4V3WW2V39F3H4D40X0K",
+      "type": "openapi/action",
+      "config": {
+        "path": "DEFAULT",
+        "method": "GET",
+        "servers": [
+          {
+            "url": "https://www.taskade.com/api/v1"
+          }
+        ],
+        "description": "DEFAULT",
+        "operationId": "DEFAULT"
+      },
+      "enabled": true
+    },
+    {
+      "id": "user:01KRAKC4V3Y4WYBHN4G70EFDR1",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRAKC4V3C3EJCGNDM6G1V53T",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "variables": {
+    "27hJHCGWm8Evyahi": {
+      "id": "27hJHCGWm8Evyahi",
+      "rank": "V",
+      "type": "string"
+    },
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "k",
+      "type": "string"
+    },
+    "8XFEVUH9UFnpqvCb": {
+      "id": "8XFEVUH9UFnpqvCb",
+      "rank": "s",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "w",
+      "type": "string"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "y",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "z",
+      "type": "string"
+    },
+    "mkmyZpHKzXsHnaZh": {
+      "id": "mkmyZpHKzXsHnaZh",
+      "rank": "zV",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "zk",
+      "type": "string"
+    },
+    "qn7yDPeyi8YqPi8n": {
+      "id": "qn7yDPeyi8YqPi8n",
+      "rank": "zs",
+      "type": "string"
+    },
+    "3cc14cdb-16f3-4d2e-a47d-43fbd44284c3": {
+      "id": "3cc14cdb-16f3-4d2e-a47d-43fbd44284c3",
+      "rank": "zw",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "27hJHCGWm8Evyahi",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8XFEVUH9UFnpqvCb",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BAweoikS7a1pRZYk",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mkmyZpHKzXsHnaZh",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "qn7yDPeyi8YqPi8n",
+      "type": "agent-template-variable-input-type"
+    }
+  ],
+  "addToKnowledgeMediaVariables": [
+    {
+      "id": "3cc14cdb-16f3-4d2e-a47d-43fbd44284c3",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

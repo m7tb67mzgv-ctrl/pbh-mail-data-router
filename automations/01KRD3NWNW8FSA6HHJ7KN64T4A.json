@@ -1,0 +1,238 @@
+{
+  "version": "2",
+  "flowTitle": "📁 Lucet Folder → Intake & Route",
+  "trigger": {
+    "valid": false,
+    "displayName": "New File in Lucet Folder",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-piece-google-drive",
+      "pieceVersion": "1.0.0",
+      "triggerName": "new_fileV2",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "dd100001-0001-4001-d001-000000000001",
+      "valid": true,
+      "displayName": "Add Document to Taskade Media",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "url.addToMedia",
+        "input": {
+          "url": "{{ trigger[\"fileUrl\"] }}",
+          "emptyUrlBehavior": "fail"
+        }
+      }
+    },
+    {
+      "name": "dd100002-0002-4002-d002-000000000002",
+      "valid": true,
+      "displayName": "Classify Lucet Document",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.categorize",
+        "input": {
+          "input": "Classify this Lucet behavioral health payer document based on filename: {{ trigger[\"file\"] }}",
+          "output": {
+            "type": "custom",
+            "schema": {
+              "type": "object",
+              "required": [
+                "documentType",
+                "priority"
+              ],
+              "properties": {
+                "priority": {
+                  "enum": [
+                    "urgent",
+                    "high",
+                    "normal",
+                    "low"
+                  ],
+                  "type": "string"
+                },
+                "documentType": {
+                  "enum": [
+                    "authorization_request",
+                    "claim_denial",
+                    "payment_eob",
+                    "medical_records_request",
+                    "prior_authorization",
+                    "eligibility_response",
+                    "correspondence",
+                    "documentation_request",
+                    "appeal_notice",
+                    "audit_request",
+                    "other"
+                  ],
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "dd100003-0003-4003-d003-000000000003",
+      "valid": false,
+      "displayName": "Create Intake Task — Lucet",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@rec04": {
+              "data": {
+                "value": "{{ dd100002-0002-4002-d002-000000000002[\"priority\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@rec04"
+            },
+            "@rec05": {
+              "data": {
+                "value": "opt-received"
+              },
+              "rank": "1",
+              "fieldId": "@rec05"
+            },
+            "@rec06": {
+              "data": {
+                "value": "{{ dd100002-0002-4002-d002-000000000002[\"documentType\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@rec06"
+            }
+          },
+          "content": "[Lucet] {{ trigger[\"file\"] }}",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "ACuwFdiVnTyknrmj"
+          }
+        }
+      }
+    },
+    {
+      "name": "dd100004-0004-4004-d004-000000000004",
+      "valid": true,
+      "displayName": "Route by Priority",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "dd100005-0005-4005-d005-000000000005",
+          "valid": true,
+          "displayName": "🟢 Normal / Low",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": [
+            {
+              "name": "dd100006-0006-4006-d006-000000000006",
+              "valid": false,
+              "displayName": "Log to Daily Digest Queue",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec08": {
+                      "data": {
+                        "value": "📋 Queued — Lucet | {{ dd100002-0002-4002-d002-000000000002[\"priority\"] }} | {{ dd100002-0002-4002-d002-000000000002[\"documentType\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec08"
+                    }
+                  },
+                  "nodeId": "{{ dd100003-0003-4003-d003-000000000003[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "dd100007-0007-4007-d007-000000000007",
+          "valid": true,
+          "displayName": "🔴 Urgent / High — Alert",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "6bba1e98-1d95-4d67-bc6b-93d039a60a2e",
+                        "data": "{{ dd100002-0002-4002-d002-000000000002[\"priority\"] }}",
+                        "comparator": "urgent"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "77c9fd83-e2c9-47be-a491-dcf52d50cd7d",
+                        "data": "{{ dd100002-0002-4002-d002-000000000002[\"priority\"] }}",
+                        "comparator": "high"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "dd100008-0008-4008-d008-000000000008",
+              "valid": false,
+              "displayName": "Send Urgent Lucet Alert",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "1.0.0",
+                "actionName": "sendEmail",
+                "input": {
+                  "to": "intake-team@phoenixbehavioralhealthcare.com",
+                  "subject": "🔴 URGENT — Lucet: {{ trigger[\"file\"] }}",
+                  "bodyHtml": "<h2 style='color:#dc2626;'>⚠️ Lucet Urgent Document</h2><table style='border-collapse:collapse;width:100%;font-family:sans-serif;font-size:14px;'><tr><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Payer</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>Lucet</td></tr><tr><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Document</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>{{ trigger[\"file\"] }}</td></tr><tr style='background:#fef2f2;'><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Priority</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;color:#dc2626;font-weight:bold;'>{{ dd100002-0002-4002-d002-000000000002[\"priority\"] }}</td></tr><tr><td style='padding:10px 8px;font-weight:bold;'>Type</td><td style='padding:10px 8px;'>{{ dd100002-0002-4002-d002-000000000002[\"documentType\"] }}</td></tr></table>"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

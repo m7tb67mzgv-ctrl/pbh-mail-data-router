@@ -1,0 +1,79 @@
+{
+  "version": "2",
+  "flowTitle": "📋 Daily Normal/Low Intake Digest",
+  "trigger": {
+    "valid": true,
+    "displayName": "Every Day at 8:00 AM",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-schedule",
+      "pieceVersion": "1.0.0",
+      "triggerName": "schedule.daily",
+      "input": {
+        "timezone": "America/New_York",
+        "timeOfDay": "9:00 AM"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "bb223344-5566-7788-99aa-bbccddeeff00",
+      "valid": false,
+      "displayName": "Find Normal/Low Priority Tasks",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "tasks.find",
+        "input": {
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "ACuwFdiVnTyknrmj"
+          },
+          "rowsToReturn": "all_matching_rows",
+          "noTasksFoundBehavior": "continue"
+        }
+      }
+    },
+    {
+      "name": "cc334455-6677-8899-aabb-ccddeeff0011",
+      "valid": true,
+      "displayName": "Summarise Tasks with AI",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.generate",
+        "input": {
+          "input": "{{ bb223344-5566-7788-99aa-bbccddeeff00[\"tasks\"] }}",
+          "prompt": "You are a medical records intake coordinator. You will receive a JSON array of intake tasks. Each task has fields including: Patient Name (fields/@rec01), Record ID (fields/@rec02), Priority (fields/@rec04: opt-medium=Medium, opt-low=Low), Status (fields/@rec05), Assigned To (fields/@rec06), Intake Date (fields/@rec07), Notes (fields/@rec08), and Company Name (fields/@7KNE0). Summarise these Normal/Low priority documents into a clean daily digest email body in HTML format. Group by Company, then by Priority (Medium first, then Low). For each record list: Patient Name, Record ID, Status, Assigned To, and Intake Date. Keep it concise and professional. If the input is empty or null, write a short message stating no Normal/Low priority documents were received today."
+        }
+      }
+    },
+    {
+      "name": "dd445566-7788-99aa-bbcc-ddeeff001122",
+      "valid": false,
+      "displayName": "Send Daily Digest Email",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-piece-gmail",
+        "pieceVersion": "1.0.0",
+        "actionName": "sendEmail",
+        "input": {
+          "cc": "david.kniffin@phoenix-bhc.com, Brian.Quattlebaum@Phoenix-bhc.com",
+          "to": "jasontackner@gmail.com",
+          "subject": "📋 Daily Intake Digest — Normal/Low Priority Documents",
+          "bodyHtml": "{{ cc334455-6677-8899-aabb-ccddeeff0011[\"result\"] }}"
+        }
+      }
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

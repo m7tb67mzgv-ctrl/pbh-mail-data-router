@@ -1,0 +1,68 @@
+{
+  "version": "2",
+  "flowTitle": "Task Due Alert",
+  "trigger": {
+    "valid": true,
+    "displayName": "Task Due",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "1.0.0",
+      "triggerName": "task.due",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "81e1327c-7d8d-4ad5-8f74-561e5ac0a3e2",
+      "valid": false,
+      "displayName": "Ask Phoenix Assistant for Due Alert",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "A task is now due. Task: {{ trigger[\"nodeText\"] }}. Please provide a brief 1-sentence priority alert for the intake team.",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    },
+    {
+      "name": "71015e01-12d9-4fce-9c18-429a13378b11",
+      "valid": false,
+      "displayName": "Log Due Alert to Audit Project",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "content": "DUE ALERT: {{ trigger[\"nodeText\"] }} — {{ 81e1327c-7d8d-4ad5-8f74-561e5ac0a3e2[\"result\"] }}",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "BAweoikS7a1pRZYk"
+          }
+        }
+      }
+    }
+  ],
+  "variables": {
+    "01KQE2NZ6BC3Y10BM5MGVZXJ0E": {
+      "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

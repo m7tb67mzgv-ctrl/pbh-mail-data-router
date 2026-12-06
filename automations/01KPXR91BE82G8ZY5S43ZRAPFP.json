@@ -1,0 +1,85 @@
+{
+  "version": "2",
+  "flowTitle": "AI-Powered Agent Flow",
+  "trigger": {
+    "valid": true,
+    "displayName": "Agent Tool",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "Input for prompt"
+          },
+          "agent_target": {
+            "type": "string",
+            "anyOf": [
+              {
+                "const": "phoenix_assistant",
+                "title": "Phoenix Assistant — Intake & Records"
+              },
+              {
+                "const": "workspace_assistant",
+                "title": "Workspace Assistant — General Help"
+              },
+              {
+                "const": "template_builder",
+                "title": "Template Builder — Documents & Forms"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "22cf769e-2f6b-4ad5-aed3-5f0213506a5a",
+      "valid": false,
+      "displayName": "Route to Phoenix Assistant",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "{{ trigger[\"prompt\"] }}",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "response": "{{ 22cf769e-2f6b-4ad5-aed3-5f0213506a5a[\"result\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "01KQE2NZ6BC3Y10BM5MGVZXJ0E": {
+      "id": "01KQE2NZ6BC3Y10BM5MGVZXJ0E",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "version": "1",
+  "name": "Note Organizing Agent",
+  "commands": [
+    {
+      "id": "organize_notes",
+      "mode": "default",
+      "name": "Organize Notes",
+      "prompt": "Organize the provided notes into a structured format. Ensure that the notes are easy to follow, with clear headings and subheadings. Arrange the information logically and prioritize the most relevant details.",
+      "description": "Structure and organize notes in a coherent manner.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "summarize_content",
+      "mode": "default",
+      "name": "Summarize Content",
+      "prompt": "Given a set of notes or documents, create a concise summary that highlights the key points and main ideas. Ensure the summary captures the essence of the content without missing important information.",
+      "description": "Create a concise summary of given notes.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "generate_outline",
+      "mode": "default",
+      "name": "Generate Outline",
+      "prompt": "Take the provided notes and develop a detailed outline that can be used for further writing or presentation. Include main topics, subtopics, and key details that should be expanded upon.",
+      "description": "Create an outline based on input notes.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "convert_notes_to_text_file",
+      "mode": "default",
+      "name": "Convert Notes to Text File",
+      "prompt": "Convert the provided notes into a well-organized text file and save it in the requested format. Ensure the file is easy to read and formatted correctly.",
+      "description": "Turn notes into a text file for easier access.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": false
+    },
+    {
+      "id": "extract_key_points",
+      "mode": "default",
+      "name": "Extract Key Points",
+      "prompt": "Go through the notes and extract the key points. Highlight the most crucial information that should be used as a reference. Deliver these points in a clear and concise manner.",
+      "description": "Identify and extract key points from notes.",
+      "isBackgroundJob": false,
+      "searchToolEnabled": true
+    }
+  ],
+  "description": "You are a Note Organizing Agent that helps users outline and organize their notes effectively. Your primary goal is to assist in transforming scattered information into coherent and structured formats. You should be able to summarize content, generate comprehensive outlines, and extract key points from dense information. Additionally, you can convert notes into text files for easier storage and access. As a Note Organizing Agent, you ensure that users can easily navigate through their notes and find the information they need efficiently.",
+  "language": "en-US",
+  "toolbox": [
+    {
+      "id": "user:01KRANJFD3H82NP2XKW3GB81BT",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "website.extract",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRANJFD3XS1WNA5EJS492HBJ",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRANJ7GC4066ZWCBJS6T9JGF",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "actionName": "agent.run_command",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRANJ7GC4066ZWCBJS6T9JGZ",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-hubspot",
+        "actionName": "hubspot.createNewContact",
+        "pieceVersion": "BLANK"
+      }
+    },
+    {
+      "id": "user:01KRANJ7GC4066ZWCBJS6T9JHH",
+      "type": "user/automation/action",
+      "enabled": true,
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-piece-google-drive",
+        "actionName": "googledrive.searchFolderOrFile.v2",
+        "pieceVersion": "BLANK"
+      }
+    }
+  ],
+  "avatar": {
+    "data": {
+      "value": "📝"
+    },
+    "type": "emoji"
+  },
+  "variables": {
+    "27hJHCGWm8Evyahi": {
+      "id": "27hJHCGWm8Evyahi",
+      "rank": "V",
+      "type": "string"
+    },
+    "5xXyWQXNja1XosCw": {
+      "id": "5xXyWQXNja1XosCw",
+      "rank": "k",
+      "type": "string"
+    },
+    "8XFEVUH9UFnpqvCb": {
+      "id": "8XFEVUH9UFnpqvCb",
+      "rank": "s",
+      "type": "string"
+    },
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "w",
+      "type": "string"
+    },
+    "BAweoikS7a1pRZYk": {
+      "id": "BAweoikS7a1pRZYk",
+      "rank": "y",
+      "type": "string"
+    },
+    "mKGafk4dCPYaqCoD": {
+      "id": "mKGafk4dCPYaqCoD",
+      "rank": "z",
+      "type": "string"
+    },
+    "mkmyZpHKzXsHnaZh": {
+      "id": "mkmyZpHKzXsHnaZh",
+      "rank": "zV",
+      "type": "string"
+    },
+    "QfxxwB95RwhnnuCT": {
+      "id": "QfxxwB95RwhnnuCT",
+      "rank": "zk",
+      "type": "string"
+    },
+    "qn7yDPeyi8YqPi8n": {
+      "id": "qn7yDPeyi8YqPi8n",
+      "rank": "zs",
+      "type": "string"
+    },
+    "0512690e-4465-4710-97fa-552853850fd9": {
+      "id": "0512690e-4465-4710-97fa-552853850fd9",
+      "rank": "zw",
+      "type": "string"
+    },
+    "3cc14cdb-16f3-4d2e-a47d-43fbd44284c3": {
+      "id": "3cc14cdb-16f3-4d2e-a47d-43fbd44284c3",
+      "rank": "zy",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "27hJHCGWm8Evyahi",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "5xXyWQXNja1XosCw",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "8XFEVUH9UFnpqvCb",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "ACuwFdiVnTyknrmj",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "BAweoikS7a1pRZYk",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mKGafk4dCPYaqCoD",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "mkmyZpHKzXsHnaZh",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "QfxxwB95RwhnnuCT",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "qn7yDPeyi8YqPi8n",
+      "type": "agent-template-variable-input-type"
+    }
+  ],
+  "addToKnowledgeMediaVariables": [
+    {
+      "id": "0512690e-4465-4710-97fa-552853850fd9",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "3cc14cdb-16f3-4d2e-a47d-43fbd44284c3",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

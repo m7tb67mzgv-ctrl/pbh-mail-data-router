@@ -1,0 +1,65 @@
+name: Type Check
+
+on:
+  push:
+    branches: [main, master, develop]
+  pull_request:
+    branches: [main, master, develop]
+
+jobs:
+  typecheck:
+    name: TypeScript Type Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      # The project uses esbuild for bundling and has no root tsconfig.
+      # We generate a minimal one for tsc --noEmit so CI catches type errors
+      # without interfering with the esbuild production build.
+      - name: Generate tsconfig for type-checking
+        run: |
+          cat > tsconfig.json << 'EOF'
+          {
+            "compilerOptions": {
+              "target": "ES2020",
+              "lib": ["ES2020", "DOM", "DOM.Iterable"],
+              "module": "ESNext",
+              "moduleResolution": "bundler",
+              "allowImportingTsExtensions": true,
+              "resolveJsonModule": true,
+              "isolatedModules": true,
+              "noEmit": true,
+              "jsx": "react-jsx",
+              "strict": true,
+              "noUnusedLocals": false,
+              "noUnusedParameters": false,
+              "noFallthroughCasesInSwitch": true,
+              "skipLibCheck": true,
+              "baseUrl": ".",
+              "paths": {
+                "@/*": ["./src/*"]
+              }
+            },
+            "include": ["src/**/*.ts", "src/**/*.tsx"],
+            "exclude": ["node_modules", "dist"]
+          }
+          EOF
+
+      - name: Run TypeScript type check
+        run: npx tsc --noEmit
+
+      - name: Build (bundle check)
+        run: npm run build
+        env:
+          NODE_ENV: production

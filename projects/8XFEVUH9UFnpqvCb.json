@@ -1,0 +1,2679 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "44a6c170-0175-4b20-a01a-73189cee12cf",
+        "text": {
+          "ops": [
+            {
+              "insert": "GO_LIVE_CHECKLIST_import-2026-01-17T11.03.07-05:00.md"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "3b59a59d-8b50-4f70-8703-6d0c29d2409f",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Brainstorming: Go-Live Checklist"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": "text"
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b4895f02-47f5-4a0c-a00c-74f32f307810",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Pre-Go-Live Preparation"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "fc1f8d61-0ea7-4427-861b-ec86e9691d20",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Finalize Product Testing"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "60a88d55-7cc1-4123-a3a7-928f8b142344",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Conduct regression testing"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "e3823b34-637c-4d60-a724-25cb14956016",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Perform load and stress testing"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "f19ff2bc-02ba-4c47-9229-2b83548efa3a",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Data Migration"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "98c34095-3982-40af-a004-e93f59799da6",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Verify data integrity post-migration"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "8c0e791c-36aa-4c09-9fa3-81798252e3dd",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Backup all relevant data"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "6f129ccd-a12f-4928-a5d7-8d2229bee33e",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Security Assessments"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "ebe58c3c-4652-486a-8820-b1cbd112dcc9",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Complete penetration testing"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "4e62fefa-d677-4a71-8d52-f1c1a246befd",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Ensure compliance with security standards"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "53c20838-31f7-4db8-be85-76f93c30d4f3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Team Readiness"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "244aabd1-380f-45f9-982a-4b4d91da8e61",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Conduct Training Sessions"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "a3acb2cc-d5ec-4c41-ac8f-56b46bc09073",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Train support team on new features"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "af4bad91-3673-4515-a52d-a0c8d5f9e89b",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Provide user training materials"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "c8f09f10-9db7-41c2-96e6-55e8b343734c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Establish Communication Plan"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "8e86659e-beab-458c-a4f2-852977d7b5e6",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Set up escalation procedures"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "6dab97bf-212d-46fb-b6cd-85d95b7a7f94",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Define contact points for each department"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "40a2a1e7-9e1a-48f2-9c1b-703a0aaabf54",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Technical Considerations"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "a0f3e31a-5219-4b52-a0c2-d9612536ca20",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Infrastructure Verification"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "c51a941d-d85e-465c-97ff-67ffaec4d2b7",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Check server capacity and performance"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "3ccedee1-d921-4b0f-b829-04582204b685",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Ensure network stability"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "982860ab-8180-4a4e-b721-6bc86c9ffa77",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Deployment Plan"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "cfd39609-982c-487c-a0aa-dccb7052987a",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Confirm deployment steps and rollback procedures"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "c93f3860-1dea-44dc-bd42-4cbfda7d211b",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Schedule downtime if necessary"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "df256422-ee1e-4868-8c34-596adc4c6b8b",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Stakeholder Communication"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "c10943ca-2101-4325-a400-25870e1bdeaa",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Notify Stakeholders"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "6691e957-77dc-43a5-bfd4-7fccfd182ccc",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Send out go-live notifications"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "4c330be1-3597-4709-8809-197a40c04ff8",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Schedule a stakeholder meeting for updates"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "1ea473bc-f268-4b27-ac94-ea2f1d42e7b2",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Update Documentation"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "b690fcb4-6cf3-4b31-b02e-6362df532b85",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Ensure all user manuals are current"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "2697ec62-c49f-46b1-9aab-809c7bbe01e8",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Update internal knowledge bases"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "35e0f7c8-a9ea-4d07-be95-23ad269043b4",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Launch Day Activities"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "c2ea0025-6d36-4f71-98d7-38d04bf63659",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Monitor System Health"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "3caf2e04-ada1-4015-9b73-8c7fe758fc82",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Set up live system monitoring tools"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "2343c044-98e2-4f38-a017-756c63bef98b",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Have IT team on standby for immediate issues"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "6b88eae1-8a59-4fbe-95e9-18bab8ac266d",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Support Channels"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "6b848b23-5195-4205-87d7-c07c4cf15b26",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Activate dedicated support channels"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "243b59cf-b48f-44ab-bdaf-455d91cace71",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Ensure customer service is available and informed"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "2c77f2d8-73e9-49fa-ba4c-1af1b5b3b181",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Post-Go-Live Review"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "e5dd1a31-4892-4a9e-95ed-09681af1fa45",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Analyze Initial Performance"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "a102c2b7-5f72-4cca-a177-1a02bb41800a",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Review system logs for anomalies"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "e83df579-c24c-4b4e-b1ae-8c1a7a5b6466",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Gather user feedback on initial issues"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "62f63da9-12a5-42ba-9392-a3bab05c0deb",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Conduct Post-Mortem"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "checkbox",
+                      "children": "checkbox"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "68fe32a7-f109-402a-8327-4c68fca4126a",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Identify successful practices and areas for improvement"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "e4fe8eb9-9f5d-46bf-96b6-2ea0120245c7",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Document lessons learned for future launches"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "c440d645-277d-4775-8da2-b2ce241582c7",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "To have this live for employees by tomorrow and get everyone loaded, here’s the minimum “go-live checklist” I’d focus on, tied to your existing Taskade projects. I’ll keep it tight and action-oriented."
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "159a1a04-15fc-4349-9121-4833972362b5",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "1. Final System Configuration (Today)"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "d3c5614c-4870-4c64-a9d6-437dbdc3996c",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "A. Routing Rules",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "537c6b1f-2264-4039-8462-ed1e4b85d143",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Project:",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": " 🔄 Routing Rules & Logic – mKGafk4dCPYaqCoD"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "7f2a5f65-4ced-4819-bbbd-95d91f459185",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Critical Priority Records",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "c62298ee-5763-445d-a86c-38de636c8173",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Confirm: what makes a record “critical” (keywords, payer, diagnosis, flags)?"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "af90676a-c719-45a4-bb11-c1588bfd79ec",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Confirm: SLA (e.g., must be reviewed within X hours)."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "597979f3-d22a-4f2d-a0a3-d0beb4114263",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Route immediately to Escalation Manager"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "7bfce581-f4c2-4cb7-ae32-7aac7f648c74",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Map to: Marcus Williams – Escalation Manager (Team Directory project)."
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "0b3afece-33e1-479e-b801-e6b1b7dde891",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Verify: notification method (email, in-app, SMS?) and that it actually fires."
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "1652e9a2-1590-47c4-8e42-4abff861e5b7",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Send notification to Executive Management"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": [
+                              {
+                                "type": "text",
+                                "id": "2eb2c0c5-ccd5-4e19-a905-8608ae6c6bd0",
+                                "text": {
+                                  "ops": [
+                                    {
+                                      "insert": "Decide who exactly (e.g., Rachel Morrison – CMO, others?)."
+                                    },
+                                    {
+                                      "insert": "\n",
+                                      "attributes": {
+                                        "paragraph": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "format": {
+                                  "node": "bullet",
+                                  "children": "bullet"
+                                },
+                                "collapsed": false,
+                                "completed": false,
+                                "children": []
+                              },
+                              {
+                                "type": "text",
+                                "id": "82490739-8fc3-489e-bea5-2977e962b656",
+                                "text": {
+                                  "ops": [
+                                    {
+                                      "insert": "Test: create a dummy critical case and confirm notifications arrive."
+                                    },
+                                    {
+                                      "insert": "\n",
+                                      "attributes": {
+                                        "paragraph": true
+                                      }
+                                    }
+                                  ]
+                                },
+                                "format": {
+                                  "node": "bullet",
+                                  "children": "bullet"
+                                },
+                                "collapsed": false,
+                                "completed": false,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "a261867d-2a22-456c-a932-c65e6f3aa8b9",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Legal Review Records / Assign to Legal Team",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "8ae1fe91-7a42-45e1-8617-572ea2271c91",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Map: “Legal Review” →TBD – Legal Counsel and/or legal team queue."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "aedc990a-89d5-4f8c-9338-ea468dc763ca",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Define: which record types/payers/flags trigger legal review."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "cd714106-f9c0-4f9c-bcfa-ab5f6391e73e",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Consultation Records / Match to Consultant by Specialty",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "ad218c21-e3b1-4f1f-9a73-2b7538e41d2e",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Build mapping from specialty → consultant (use 👥 Team Directory)."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "3c8510dc-2307-444f-9bc6-0bd1b17f128b",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "B. Intake Templates & Docs",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "8b988234-a6bb-4dc7-935b-33eae3ab7257",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Project:",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": " 📁 Document Repository – QfxxwB95RwhnnuCT"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "8abef409-1787-41bc-b810-f4c77264ae21",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Face Sheet Templates",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "c21d2b85-54cc-4211-89d0-1d92e00f93b1",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Confirm which one is “default”:"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "22e9756c-795f-4ce8-af6a-e3e38f2dae65",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Standard Patient Face Sheet v2.1"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "04348404-4143-49e0-901d-56a78944322a",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Emergency Admission Face Sheet"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "id": "3a890d77-412d-4498-9d5b-73c6fff6e615",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Lock or clearly label “v2.1” as current version."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "2aab1176-73b4-4110-ad2f-d512986d6f11",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Payer-Specific Requirements",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "a752efac-ce69-44a0-8e6c-3dca68671b81",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Ensure top 3–5 payers you use most are updated:"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "0621b84d-4811-4c52-bc94-d9667850745c",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Medicare Authorization Requirements 2025"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "de8efcc8-46f0-47b1-9c23-ffec1caed308",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "BCBS Pre-Auth Guidelines"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "16f473d1-13ec-4c07-912c-06ac90f0c9d9",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "UHC Documentation Standards"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "id": "b9e93df7-c154-406c-8de8-5ba9e988e6e3",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Link these into the intake workflow so staff can open them quickly."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "1cf1e6d3-a581-49c1-85d1-7adbe42085f5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Exception Letters & SIU Docs",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "f5a26fa8-840b-4326-8ddb-c277caa195e3",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Make sure the templates (Medical Necessity Exception, Appeals, SIU forms) are:"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "4b746728-d35e-4713-bef6-5cf3e6219e63",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Easy to find."
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "10a41d83-6d87-4974-aac0-1363152b6b55",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "In the right formats (docx/pdf) and not outdated."
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "7500a9cf-5cd1-4b62-bbac-5899f866a27e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "2. Load Employees & Roles (Today)"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "aba51a49-8c49-4eb3-bdce-f6de2caf25d8",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "A. Build Your Team Directory for Routing",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "37eb81a4-139b-4bb5-bc4f-5ddf92f5f891",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Project:",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": " 👥 Team Directory – BGexVH4WWFzKRHgp"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "0f697c0a-2f5a-463b-8b39-e008019f8e34",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "At a minimum, have one clear owner for each key category:"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "c6cb365f-287c-4b1a-a6cf-877d853a969a",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Escalations: TBD– Escalation Manager (already there)"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "50239b60-2a91-44e4-9a31-e74eab620da0",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Clinical decisions / complex medical questions: Rachel Morrison – CMO, plus consultants like TBD"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "b48be4b8-81ec-404b-bc2f-c24ef712423e",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Legal / compliance: David Park – Legal Counsel."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "92e7a0a3-2933-4270-a039-f9682881b383",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Frontline intake team: add all intake staff with:"
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "7cbadcb8-6077-4d26-b690-20c66c4807fd",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Role (Intake Specialist, Supervisor, etc.)"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "34a278e8-4ff1-4473-a72d-c259c6d10966",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Department"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "e1805f54-ab8e-4fe5-8576-fb4dcd8b6970",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Specialty (if applicable)"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          },
+                          {
+                            "type": "text",
+                            "id": "babda8c6-b4ee-46e4-a973-5cc4cdd8e9f1",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Working hours / timezone if relevant."
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "id": "f3547fd0-d06c-40ae-8294-41f4232dd8b5",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "B. Align Routing Rules to People",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "09bc3c52-3fe7-4b84-ba48-d3c4584c00c8",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "For each rule in Routing Rules & Logic, explicitly map:"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "c2b94d4e-2df2-4a13-9d77-67265441476e",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "“Critical Priority” → Marcus / Escalation queue."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "e7cadec6-9b89-4ece-b819-071bebf7db8f",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "“Legal Review” → Legal queue / David."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "74134675-e6d8-4fd8-ab8b-63f99a3aa3f7",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "“Consultation – Cardiology” → Dr. Foster."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "id": "ae0e7fa4-3bf3-4633-88d9-661a1d242f23",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Repeat for other specialties as you add them."
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "id": "d00a565a-c627-437a-b292-c5e90d57ab5e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "3. Define “Ready for Go-Live” Metrics"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "h2",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": [
+                  {
+                    "type": "text",
+                    "id": "71930422-dbaa-4a71-ad10-59b875b17692",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Project:",
+                          "attributes": {
+                            "bold": true
+                          }
+                        },
+                        {
+                          "insert": " 📊 Analytics & Metrics – BAweoikS7a1pRZYk"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "text",
+                      "children": "text"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": []
+                  },
+                  {
+                    "type": "text",
+                    "id": "9a7e0283-8297-47f5-8ff5-4b557eed1a73",
+                    "text": {
+                      "ops": [
+                        {
+                          "insert": "Set realistic day-1 expectations:"
+                        },
+                        {
+                          "insert": "\n",
+                          "attributes": {
+                            "paragraph": true
+                          }
+                        }
+                      ]
+                    },
+                    "format": {
+                      "node": "bullet",
+                      "children": "bullet"
+                    },
+                    "collapsed": false,
+                    "completed": false,
+                    "children": [
+                      {
+                        "type": "text",
+                        "id": "36e5be19-53d6-4032-bc9c-959cd3954163",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Average Routing Time",
+                              "attributes": {
+                                "bold": true
+                              }
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "1be9cdf9-79db-40d4-be00-5447c9dcfaf8",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Decide target: e.g., under 10 minutes for standard, under 2 minutes for critical."
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "id": "4586d18a-7ab8-409f-848f-04af10ef8ee8",
+                        "text": {
+                          "ops": [
+                            {
+                              "insert": "Records Processed Today",
+                              "attributes": {
+                                "bold": true
+                              }
+                            },
+                            {
+                              "insert": "\n",
+                              "attributes": {
+                                "paragraph": true
+                              }
+                            }
+                          ]
+                        },
+                        "format": {
+                          "node": "bullet",
+                          "children": "bullet"
+                        },
+                        "collapsed": false,
+                        "completed": false,
+                        "children": [
+                          {
+                            "type": "text",
+                            "id": "727a913c-09a8-4991-84f7-f2972e9d512d",
+                            "text": {
+                              "ops": [
+                                {
+                                  "insert": "Estimate target"
+                                },
+                                {
+                                  "insert": "\n",
+                                  "attributes": {
+                                    "paragraph": true
+                                  }
+                                }
+                              ]
+                            },
+                            "format": {
+                              "node": "bullet",
+                              "children": "bullet"
+                            },
+                            "collapsed": false,
+                            "completed": false,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "avatar": {
+      "type": "emoji",
+      "value": "✅"
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "version": "2",
+  "flowTitle": "📁 Aetna Folder → Intake & Route",
+  "trigger": {
+    "valid": false,
+    "displayName": "New File in Aetna Folder",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-piece-google-drive",
+      "pieceVersion": "1.0.0",
+      "triggerName": "new_fileV2",
+      "input": {}
+    }
+  },
+  "actions": [
+    {
+      "name": "aa100001-0001-4001-a001-000000000001",
+      "valid": true,
+      "displayName": "Add Document to Taskade Media",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "pieceVersion": "1.0.0",
+        "actionName": "url.addToMedia",
+        "input": {
+          "url": "{{ trigger[\"fileUrl\"] }}",
+          "emptyUrlBehavior": "fail"
+        }
+      }
+    },
+    {
+      "name": "aa100002-0002-4002-a002-000000000002",
+      "valid": true,
+      "displayName": "Classify Aetna Document",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "ai.categorize",
+        "input": {
+          "input": "Classify this Aetna payer document based on filename: {{ trigger[\"file\"] }}",
+          "output": {
+            "type": "custom",
+            "schema": {
+              "type": "object",
+              "required": [
+                "documentType",
+                "priority"
+              ],
+              "properties": {
+                "priority": {
+                  "enum": [
+                    "urgent",
+                    "high",
+                    "normal",
+                    "low"
+                  ],
+                  "type": "string"
+                },
+                "documentType": {
+                  "enum": [
+                    "authorization_request",
+                    "claim_denial",
+                    "payment_eob",
+                    "medical_records_request",
+                    "prior_authorization",
+                    "eligibility_response",
+                    "correspondence",
+                    "documentation_request",
+                    "appeal_notice",
+                    "audit_request",
+                    "other"
+                  ],
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "aa100003-0003-4003-a003-000000000003",
+      "valid": false,
+      "displayName": "Create Intake Task — Aetna",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "pieceVersion": "1.0.0",
+        "actionName": "task.create",
+        "input": {
+          "fields": {
+            "@pyr01": {
+              "data": {
+                "value": "opt-payer-aetna"
+              },
+              "rank": "3",
+              "fieldId": "@pyr01"
+            },
+            "@rec04": {
+              "data": {
+                "value": "{{ aa100002-0002-4002-a002-000000000002[\"priority\"] }}"
+              },
+              "rank": "0",
+              "fieldId": "@rec04"
+            },
+            "@rec05": {
+              "data": {
+                "value": "opt-received"
+              },
+              "rank": "1",
+              "fieldId": "@rec05"
+            },
+            "@rec06": {
+              "data": {
+                "value": "{{ aa100002-0002-4002-a002-000000000002[\"documentType\"] }}"
+              },
+              "rank": "2",
+              "fieldId": "@rec06"
+            }
+          },
+          "content": "[Aetna] {{ trigger[\"file\"] }}",
+          "position": "afterbegin",
+          "projectId": {
+            "type": "flow-template-variable-input-type",
+            "id": "ACuwFdiVnTyknrmj"
+          }
+        }
+      }
+    },
+    {
+      "name": "aa100004-0004-4004-a004-000000000004",
+      "valid": true,
+      "displayName": "Route by Priority",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "aa100005-0005-4005-a005-000000000005",
+          "valid": true,
+          "displayName": "🟢 Normal / Low",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": [
+            {
+              "name": "aa100006-0006-4006-a006-000000000006",
+              "valid": false,
+              "displayName": "Log to Daily Digest Queue",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "1.0.0",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@rec08": {
+                      "data": {
+                        "value": "📋 Queued — Aetna | {{ aa100002-0002-4002-a002-000000000002[\"priority\"] }} | {{ aa100002-0002-4002-a002-000000000002[\"documentType\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@rec08"
+                    }
+                  },
+                  "nodeId": "{{ aa100003-0003-4003-a003-000000000003[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ACuwFdiVnTyknrmj"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "aa100007-0007-4007-a007-000000000007",
+          "valid": true,
+          "displayName": "🔴 Urgent / High — Alert",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "d295d277-f31c-47b4-9c69-1919d0a80537",
+                        "data": "{{ aa100002-0002-4002-a002-000000000002[\"priority\"] }}",
+                        "comparator": "urgent"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "cbc1c0df-9072-4fbd-a016-b32021b80108",
+                        "data": "{{ aa100002-0002-4002-a002-000000000002[\"priority\"] }}",
+                        "comparator": "high"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "aa100008-0008-4008-a008-000000000008",
+              "valid": false,
+              "displayName": "Send Urgent Aetna Alert",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "1.0.0",
+                "actionName": "sendEmail",
+                "input": {
+                  "to": "intake-team@phoenixbehavioralhealthcare.com",
+                  "subject": "🔴 URGENT — Aetna: {{ trigger[\"file\"] }}",
+                  "bodyHtml": "<h2 style='color:#dc2626;'>⚠️ Aetna Urgent Document</h2><table style='border-collapse:collapse;width:100%;font-family:sans-serif;font-size:14px;'><tr><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Payer</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>Aetna</td></tr><tr><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Document</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>{{ trigger[\"file\"] }}</td></tr><tr style='background:#fef2f2;'><td style='padding:10px 8px;font-weight:bold;border-bottom:1px solid #e5e7eb;'>Priority</td><td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;color:#dc2626;font-weight:bold;'>{{ aa100002-0002-4002-a002-000000000002[\"priority\"] }}</td></tr><tr><td style='padding:10px 8px;font-weight:bold;'>Type</td><td style='padding:10px 8px;'>{{ aa100002-0002-4002-a002-000000000002[\"documentType\"] }}</td></tr></table>"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ACuwFdiVnTyknrmj": {
+      "id": "ACuwFdiVnTyknrmj",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

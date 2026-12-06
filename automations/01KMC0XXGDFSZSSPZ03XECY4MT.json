@@ -1,0 +1,72 @@
+{
+  "version": "2",
+  "flowTitle": "Agent Tool: Template Builder Agent",
+  "trigger": {
+    "valid": true,
+    "displayName": "Agent Tool",
+    "type": "MANUAL",
+    "settings": {
+      "inputUiInfo": {},
+      "paramsSchema": {
+        "type": "object",
+        "properties": {
+          "context": {
+            "type": "string",
+            "description": "Input for context"
+          },
+          "request": {
+            "type": "string",
+            "description": "Input for request"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "abf2a7e0-dd24-4a5e-ab7b-ad11f281f2e6",
+      "valid": false,
+      "displayName": "Ask Template Builder Agent",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "1.0.0",
+        "actionName": "agent.ask",
+        "input": {
+          "input": "Template Request: {{ trigger[\"request\"] }}\n\nContext: {{ trigger[\"context\"] }}",
+          "agentId": {
+            "type": "flow-template-variable-input-type",
+            "id": "01KJ0WQVCM4YGPA6XZTVX7PX2A"
+          },
+          "outputType": "plaintext"
+        }
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "type": "http_response",
+      "body": {
+        "type": "json",
+        "data": {
+          "type": "basic",
+          "payload": [
+            {
+              "template": "{{ abf2a7e0-dd24-4a5e-ab7b-ad11f281f2e6[\"result\"] }}"
+            }
+          ]
+        }
+      },
+      "key": "trigger"
+    }
+  ],
+  "variables": {
+    "01KJ0WQVCM4YGPA6XZTVX7PX2A": {
+      "id": "01KJ0WQVCM4YGPA6XZTVX7PX2A",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-space-agent-id"
+    }
+  }
+}
